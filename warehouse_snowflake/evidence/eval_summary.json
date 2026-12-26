@@ -1,0 +1,9 @@
+{
+  "question_count": 80,
+  "actual_executions": 80,
+  "matches": 80,
+  "median_local_query_ms": 0.014686999999999999,
+  "backend": "SQLite, strict deterministic planner, live query execution against captured source data",
+  "llm_calls": 0,
+  "production_or_llm_accuracy_claim": false
+}

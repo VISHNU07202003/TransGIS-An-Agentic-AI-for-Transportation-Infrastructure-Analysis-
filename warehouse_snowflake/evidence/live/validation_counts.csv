@@ -1,0 +1,11 @@
+METRIC,N
+features,834
+observations,1760
+observed,435
+unavailable,1325
+feature_conflicts,0
+observation_conflicts,0
+h3_mismatch,0
+feature_landing,1668
+obs_landing,3520
+candidates,638

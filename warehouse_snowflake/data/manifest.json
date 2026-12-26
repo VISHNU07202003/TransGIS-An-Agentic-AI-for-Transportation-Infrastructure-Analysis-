@@ -1,0 +1,18 @@
+{
+  "captured_utc": "2026-12-26T22:20:02.604027+00:00",
+  "scope": "Bounded public API snapshots, not original research freeze; zero city values conservatively withheld, not interpreted as measured zero. FDOT Alachua 2025 AADT separate from municipal historical ADT; no entity merge.",
+  "sources": {
+    "gainesville": {
+      "url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "sha256": "1b68858ff3ed93f8ea02c39f49741818f3587f235074d12d5c9294b19ca0c759",
+      "count": 463,
+      "geometry_crs": "EPSG:4326"
+    },
+    "fdot": {
+      "url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "sha256": "8623cd9b810650ea529d0e7cfa5008894ca46b58c91e2b1bb6f331617d3f4c74",
+      "count": 371,
+      "geometry_crs": "EPSG:4326"
+    }
+  }
+}

@@ -16,3 +16,7 @@ postgres_data/
 .coverage
 .vscode/
 .idea/
+
+# Snowflake pilot local generated databases/exports
+runs/
+transgis_state.db

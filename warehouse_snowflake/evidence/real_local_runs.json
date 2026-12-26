@@ -1,0 +1,2046 @@
+[
+  {
+    "id": "P001",
+    "question": "What is the AADT for FDOT object 13166 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:13166",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 250,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:13166",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "b9973bd4098cf37d65390ecdf1724facdaf6ca1783c6e1ef6fec47a0c9c3d224",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 250.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 1.342992
+  },
+  {
+    "id": "P002",
+    "question": "What is the AADT for FDOT object 13172 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:13172",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 10800,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:13172",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "e6041f7068c499399146090bdeb307f7a51086abec4cc3155285ffd8fbe77e3e",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 10800.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.04696
+  },
+  {
+    "id": "P003",
+    "question": "What is the AADT for FDOT object 13175 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:13175",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 650,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:13175",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "59dda42560c27c650576d7135c8a31b76aa1a818ce8eaa6a4b61782d2a53017e",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 650.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.018718
+  },
+  {
+    "id": "P004",
+    "question": "What is the AADT for FDOT object 13180 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:13180",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 30000,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:13180",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "ceff7ee4f60cdbe6de291888dcd3061a0fb309e162e79cc79452757e71b9860b",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 30000.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.015653
+  },
+  {
+    "id": "P005",
+    "question": "What is the AADT for FDOT object 16075 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16075",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 24500,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16075",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "7a37e5727a865f5de103491f184b5ae5a10d5a008e1a9f94ade18d3c02609a3a",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 24500.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.014702
+  },
+  {
+    "id": "P006",
+    "question": "What is the AADT for FDOT object 16080 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16080",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 7800,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16080",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "d459356b95daec15952ff2adef75c18bcc80337c4855b3814dc2a545e522b2fb",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 7800.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.013901
+  },
+  {
+    "id": "P007",
+    "question": "What is the AADT for FDOT object 16088 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16088",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 29500,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16088",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "c388102395490096452769fce980be8feb21ae3fc12941521f53a6ad279efecd",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 29500.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.01342
+  },
+  {
+    "id": "P008",
+    "question": "What is the AADT for FDOT object 16096 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16096",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 26705,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16096",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "7e23149f23517caa1a580687626a80f90056ab3e4889d583ec5ef2a2ddd6d4fe",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 26705.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.0137
+  },
+  {
+    "id": "P009",
+    "question": "What is the AADT for FDOT object 16099 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16099",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 10000,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16099",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "599a7089ef9244382503cd43a3bae6a6a169d60eae6c208461faf5d51147ee95",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 10000.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.014862
+  },
+  {
+    "id": "P010",
+    "question": "What is the AADT for FDOT object 16105 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16105",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 18300,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16105",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "b0b1bd61c5d1f76e6c9b3d17bcf6d5e4c6e93d6dac076c42df5a613e654ae66d",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 18300.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.014311
+  },
+  {
+    "id": "P011",
+    "question": "What is the AADT for FDOT object 16113 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16113",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 7700,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16113",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "7502c32fa3b735ee1a498be13c7185557b471635df61b1099cb1a732857f9636",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 7700.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.014382
+  },
+  {
+    "id": "P012",
+    "question": "What is the AADT for FDOT object 16121 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16121",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 27500,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16121",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "50ac536e568280874f7786888a8332eb7331cea1ad3c1f0eb2b14e2cbb29d103",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 27500.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.049303
+  },
+  {
+    "id": "P013",
+    "question": "What is the AADT for FDOT object 16131 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16131",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 4996,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16131",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "daf52dbbabe9bf83c018964deab8d1eb5054285adb0b4993c1a62621e251b5f3",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 4996.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.015293
+  },
+  {
+    "id": "P014",
+    "question": "What is the AADT for FDOT object 16138 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16138",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 1800,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16138",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "c7c1c6c7f2842c0314319b8762030a38fee63dbfbfd2f0698664ed10e040f97a",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 1800.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.014842
+  },
+  {
+    "id": "P015",
+    "question": "What is the AADT for FDOT object 16146 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16146",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 9200,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16146",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "8d8798e7d7169672b48e217d8de551308754a66e4c1c6b2d8616cc07c45dcb42",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 9200.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.01362
+  },
+  {
+    "id": "P016",
+    "question": "What is the AADT for FDOT object 16152 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16152",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 1500,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16152",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "d7c3dc712fb0f850159708abb5e93bad9792b669be002e2dae18ca5de4c3a161",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 1500.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.01357
+  },
+  {
+    "id": "P017",
+    "question": "What is the AADT for FDOT object 16155 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16155",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 21000,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16155",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "061054a717ae51f22a3e82f24389166c1dd8be876942809c3203046f2817106d",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 21000.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.016034
+  },
+  {
+    "id": "P018",
+    "question": "What is the AADT for FDOT object 16161 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16161",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 20000,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16161",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "ca7995191ee359fe82c4ee6fea17dc30366ceca55ce804f26bde9844d32f811b",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 20000.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.01384
+  },
+  {
+    "id": "P019",
+    "question": "What is the AADT for FDOT object 16167 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16167",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 700,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16167",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "435fd0340334b5a058f7f24a02be65d4bf3150b0c5617a070e6f7342ce9ebedd",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 700.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.012789
+  },
+  {
+    "id": "P020",
+    "question": "What is the AADT for FDOT object 16168 in 2025?",
+    "category": "fdot_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16168",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 6300,
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16168",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "a1e3a2c2b7be961bb02ad83dddc70117f027aeaeb35760dda33775a073255dea",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 6300.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "latency_ms": 0.01331
+  },
+  {
+    "id": "P021",
+    "question": "What is the ADT for Gainesville station 1000 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1000",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 16070.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1000",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "b0c45d5bec4fc4e6d913ed0376764d655e2e850357c9ca88f2fa6a18a153b25e",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 16070.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.028612
+  },
+  {
+    "id": "P022",
+    "question": "What is the ADT for Gainesville station 1001 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1001",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 15881.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1001",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "9bfdb4ffaa28a4bd66ba6a4a55f499a0a57a13e2e68ee45752abd59da11ad96b",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 15881.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.096413
+  },
+  {
+    "id": "P023",
+    "question": "What is the ADT for Gainesville station 1002 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1002",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 15418.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1002",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "012a91e53917593451d1a94be784e5af277263a6e8a66152765a2c4ede8b8b34",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 15418.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.023715
+  },
+  {
+    "id": "P024",
+    "question": "What is the ADT for Gainesville station 1003 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1003",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 13880.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1003",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "16d0be8983913d95caf412966f5ba95d76f918176f4df4cec86f0b65eb937f23",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 13880.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.014672
+  },
+  {
+    "id": "P025",
+    "question": "What is the ADT for Gainesville station 1006 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1006",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 6325.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:1006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "a5650a957bcb27b64e217f57113bdbfd781cda934b28ddf5ca3386606df2fb91",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 6325.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.013631
+  },
+  {
+    "id": "P026",
+    "question": "What is the ADT for Gainesville station 2006 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2006",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 10463.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "e9b2a94b3a9c044403b09230af7c581514020cdf2d4be9df37c66b019990b956",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 10463.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.01363
+  },
+  {
+    "id": "P027",
+    "question": "What is the ADT for Gainesville station 2010 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2010",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2454.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2010",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "19038909932ba33bce105c608916002fbed3b7e94e431f6e25f80a52ea5ee308",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2454.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.017907
+  },
+  {
+    "id": "P028",
+    "question": "What is the ADT for Gainesville station 2029 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2029",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 5987.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2029",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "ba07d689966047c838be0ea97a88041ac2b51a65f257038b65bfff9c8ff2ce75",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 5987.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.02023
+  },
+  {
+    "id": "P029",
+    "question": "What is the ADT for Gainesville station 2043 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2043",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1923.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2043",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "669147ecca9d94c44c169c945fb4332d16e2988d1dc8d6c4b56a2f8550add2f1",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1923.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.017856
+  },
+  {
+    "id": "P030",
+    "question": "What is the ADT for Gainesville station 2044 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2044",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1499.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2044",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "4f0e0438ca780432f791936d5432ca7233543f8dba705cfd4b0394c1ee4e0534",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1499.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.01377
+  },
+  {
+    "id": "P031",
+    "question": "What is the ADT for Gainesville station 2067 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2067",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1628.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2067",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "f8559c5122992848c62cd8fe5c07fbe2cc7f51954792a9300d2d793a0f5df002",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1628.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.027531
+  },
+  {
+    "id": "P032",
+    "question": "What is the ADT for Gainesville station 2105 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2105",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1695.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2105",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "6ab4f24cc868160c6b8fcfe14ab5a3cbf1258faac3a5102b2d0fd6d345b4dffa",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1695.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.020851
+  },
+  {
+    "id": "P033",
+    "question": "What is the ADT for Gainesville station 2107 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2107",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2427.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2107",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "e9a5abe65847bb2ce6e4c9987c1f837e1b8b4d7260c56d6216189724647e9c80",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2427.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.016375
+  },
+  {
+    "id": "P034",
+    "question": "What is the ADT for Gainesville station 2108 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2108",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 4840.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2108",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "ff3b7424b5af9faf90b0f0d0f4b11bd27d49ac93319285e6b221f9687f9ce93d",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 4840.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.01362
+  },
+  {
+    "id": "P035",
+    "question": "What is the ADT for Gainesville station 2109 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2109",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1782.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2109",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "21a7efbb00c304371d6559be8bfa49cc79a11b3c48f640295d0102b6c3156f14",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1782.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.01364
+  },
+  {
+    "id": "P036",
+    "question": "What is the ADT for Gainesville station 2110 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2110",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2552.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2110",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "24127211af15abc855584391e007083577705dbf47ff6b1188c9545713adae5c",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2552.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.014352
+  },
+  {
+    "id": "P037",
+    "question": "What is the ADT for Gainesville station 2120 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2120",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 7307.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2120",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "dc1959cf1d9b88e24ab40f4b8658c4eaaa0a6b26dff0943c26ae007094cda4ab",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 7307.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.022263
+  },
+  {
+    "id": "P038",
+    "question": "What is the ADT for Gainesville station 2121 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2121",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 6182.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2121",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "d3106cfceef6bc057e603dcec0b717f2c606687474492d7bba6cb2c93da45bb0",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 6182.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.014731
+  },
+  {
+    "id": "P039",
+    "question": "What is the ADT for Gainesville station 2122 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2122",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 6444.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2122",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "5919323d5d1db2492e8a247ddb2c62c7fcdfef7add815461455415d070ec47c7",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 6444.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.013981
+  },
+  {
+    "id": "P040",
+    "question": "What is the ADT for Gainesville station 3003 in 2014?",
+    "category": "city_lookup",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:3003",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 415.0,
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:3003",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "f0ce06f83f99e69dd9358453eafe5745907462ad21d3a1656963366f5e4726e4",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 415.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "latency_ms": 0.048252
+  },
+  {
+    "id": "P041",
+    "question": "What is the ADT for Gainesville station 2002 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2002",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2002",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "94a91dc617ba391bc866d04cdc423e3cf0687cedf3f21375dbf426056e3d1555",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.015393
+  },
+  {
+    "id": "P042",
+    "question": "What is the ADT for Gainesville station 2003 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2003",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2003",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "f4d1702c2a64a87228658c4ba72f5340aa0dc492c39ef692f6e8fd4f9915cf8c",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.017767
+  },
+  {
+    "id": "P043",
+    "question": "What is the ADT for Gainesville station 2004 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2004",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2004",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "7a85504151bd239e30dcf08c65ab44fa4fe3702cc89acfe36f45a766a67357cd",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.013881
+  },
+  {
+    "id": "P044",
+    "question": "What is the ADT for Gainesville station 2005 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2005",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2005",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "a3090e91a858eea5346eed3c6bb6ea5e4cad471c5fbcf5d5f12fcb411c5c0f58",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.014451
+  },
+  {
+    "id": "P045",
+    "question": "What is the ADT for Gainesville station 2007 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2007",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2007",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "387d4fb992e7567ab7e685a2ff09f04c1411301e2d73362744d22a7a779b5eab",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.01339
+  },
+  {
+    "id": "P046",
+    "question": "What is the ADT for Gainesville station 2009 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2009",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2009",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "a8777b116024df3da273ffdb1d83e8ec94735edf35289d48506d79fe7bfae415",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.012959
+  },
+  {
+    "id": "P047",
+    "question": "What is the ADT for Gainesville station 2011 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2011",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2011",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "bc332625c06dcf3b245f3160d8521f2712b495d335983af38dda6f05b189185e",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.013711
+  },
+  {
+    "id": "P048",
+    "question": "What is the ADT for Gainesville station 2012 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2012",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2012",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "32cd3ffddf538711963eb4d754b85c04bb39ae78b3e99c701666bcfda9ae9922",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.0134
+  },
+  {
+    "id": "P049",
+    "question": "What is the ADT for Gainesville station 2013 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2013",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2013",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "4449874eeba4dccd4401de2a61ce11f90e5b88e77378f8c23a008166fd85359a",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.018828
+  },
+  {
+    "id": "P050",
+    "question": "What is the ADT for Gainesville station 2014 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2014",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2014",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "6ecec7e8474888e38290b0fc4f74000f7ff82ccd4f87bf803f0f61a612c0d122",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.0134
+  },
+  {
+    "id": "P051",
+    "question": "What is the ADT for Gainesville station 2015 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2015",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2015",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "defe923748ad65bb98b20221565a086988877f1a17bd04ba477022d64bdfae35",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.01348
+  },
+  {
+    "id": "P052",
+    "question": "What is the ADT for Gainesville station 2016 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2016",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2016",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "1aea8109c7261215351b14b1b4eb9a3c4f2737070f0266603fcb26227018354b",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.013801
+  },
+  {
+    "id": "P053",
+    "question": "What is the ADT for Gainesville station 2017 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2017",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2017",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "5c56256541cd735fd84eee0f20fb148cdcada81bb16971e3014ec529cb51bc99",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.012809
+  },
+  {
+    "id": "P054",
+    "question": "What is the ADT for Gainesville station 2018 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2018",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2018",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "ed68a9658ac45eabd7b3a425f2cecc047943def8dadd6d6a2a7a956040c786c9",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.012659
+  },
+  {
+    "id": "P055",
+    "question": "What is the ADT for Gainesville station 2019 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2019",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2019",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "2455412ba9625d2cf4c1305d06bd7e885e9c67b5745b69c2636c50eb01ccc440",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.0133
+  },
+  {
+    "id": "P056",
+    "question": "What is the ADT for Gainesville station 2020 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2020",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2020",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "476f2d12ae9fb5ffb4b84da3e6f0b100e2cbb5c5d1e5906180e696aa60467d33",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.01346
+  },
+  {
+    "id": "P057",
+    "question": "What is the ADT for Gainesville station 2021 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2021",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2021",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "cb85c94e6b9fd456fbb22aa1922869c3c5ed8a2e67d1c984bbc5904cd5a87c45",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.01339
+  },
+  {
+    "id": "P058",
+    "question": "What is the ADT for Gainesville station 2022 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2022",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2022",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "487f963818e3428105bc53995d859c093ca877caea83de771904396c05627673",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.0135
+  },
+  {
+    "id": "P059",
+    "question": "What is the ADT for Gainesville station 2023 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2023",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2023",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "1ae3757c84f3fee412c6f83a9fa6f0de3837daa81c56395499f4e2d81080be9c",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.012969
+  },
+  {
+    "id": "P060",
+    "question": "What is the ADT for Gainesville station 2024 in 2014?",
+    "category": "no_data",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2024",
+      "value": null
+    },
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:2024",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "977ccd770b74737394557ac46f2f7f2fa8a7a9c4317f239926f0f41733f0d482",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null
+    },
+    "match": true,
+    "latency_ms": 0.012959
+  },
+  {
+    "id": "P061",
+    "question": "What is the source for Gainesville station 3004?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "feature_id": "gainesville:3004"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:3004",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "5d74d73c3b1716d77124fbad7287726aecf6e600b39c206f69f5e4f6e7efb848"
+    },
+    "match": true,
+    "latency_ms": 0.5665
+  },
+  {
+    "id": "P062",
+    "question": "What is the source for Gainesville station 3006?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "feature_id": "gainesville:3006"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:3006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "6b3130792e91c4a7f14f60fcc4bae1d33e7242d14dbe9fd92403973ee954c08e"
+    },
+    "match": true,
+    "latency_ms": 0.017096
+  },
+  {
+    "id": "P063",
+    "question": "What is the source for Gainesville station 3007?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "feature_id": "gainesville:3007"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:3007",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "c2f76661be8bbb9018addaae63c3f8486df3fb8668195eb45fc22beb60853761"
+    },
+    "match": true,
+    "latency_ms": 0.012418
+  },
+  {
+    "id": "P064",
+    "question": "What is the source for Gainesville station 3008?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "feature_id": "gainesville:3008"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:3008",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "3409161238fe8eb847e9a1409d4508d63b469ecc703e94a9fb010a1538a0bc35"
+    },
+    "match": true,
+    "latency_ms": 0.007952
+  },
+  {
+    "id": "P065",
+    "question": "What is the source for Gainesville station 3009?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "feature_id": "gainesville:3009"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:3009",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "bf6879620fb27f832af694f12ce66ddda59f1599c05359aaeff2e9c03440abdc"
+    },
+    "match": true,
+    "latency_ms": 0.035232
+  },
+  {
+    "id": "P066",
+    "question": "What is the source for FDOT object 16177?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "feature_id": "fdot:16177"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16177",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "374d3aa987058278a95edfd47519e98d6564e469d075ba481a9cba34965bf5cc"
+    },
+    "match": true,
+    "latency_ms": 0.011858
+  },
+  {
+    "id": "P067",
+    "question": "What is the source for FDOT object 16184?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "feature_id": "fdot:16184"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16184",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "28f69d86b0049340fd1f88e18062100cc67e721b3c4352bc6dc06f7ab76580a6"
+    },
+    "match": true,
+    "latency_ms": 0.015393
+  },
+  {
+    "id": "P068",
+    "question": "What is the source for FDOT object 16186?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "feature_id": "fdot:16186"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16186",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "fe2fa25df6540573260a6ebead0eb01b8b29a83e17f1fd37bd1b6a7b44ceb892"
+    },
+    "match": true,
+    "latency_ms": 0.011697
+  },
+  {
+    "id": "P069",
+    "question": "What is the source for FDOT object 16192?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "feature_id": "fdot:16192"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16192",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "469c685718878ab9b687950558d63b323fc7347bca2aeac8c890948a6a52a067"
+    },
+    "match": true,
+    "latency_ms": 0.037886
+  },
+  {
+    "id": "P070",
+    "question": "What is the source for FDOT object 16195?",
+    "category": "provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "feature_id": "fdot:16195"
+    },
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16195",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "44fc7f12682ba53d537a865b1d91216234226315d7474d796697c9a29d588ed7"
+    },
+    "match": true,
+    "latency_ms": 0.012569
+  },
+  {
+    "id": "P071",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 1000?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18660",
+        "fdot:16099",
+        "fdot:16536"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:1000",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "b0c45d5bec4fc4e6d913ed0376764d655e2e850357c9ca88f2fa6a18a153b25e",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:18660",
+          "distance_m": 5.420661,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        },
+        {
+          "segment_id": "fdot:16099",
+          "distance_m": 84.028958,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        },
+        {
+          "segment_id": "fdot:16536",
+          "distance_m": 89.375551,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18660",
+        "fdot:16099",
+        "fdot:16536"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.333705
+  },
+  {
+    "id": "P072",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 1001?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18660"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:1001",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "9bfdb4ffaa28a4bd66ba6a4a55f499a0a57a13e2e68ee45752abd59da11ad96b",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:18660",
+          "distance_m": 6.058068,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18660"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.029043
+  },
+  {
+    "id": "P073",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 1002?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18660"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:1002",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "012a91e53917593451d1a94be784e5af277263a6e8a66152765a2c4ede8b8b34",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:18660",
+          "distance_m": 0.281849,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18660"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.022753
+  },
+  {
+    "id": "P074",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 1003?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18660"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:1003",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "16d0be8983913d95caf412966f5ba95d76f918176f4df4cec86f0b65eb937f23",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:18660",
+          "distance_m": 0.532163,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18660"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.219305
+  },
+  {
+    "id": "P075",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 1006?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18660"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:1006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "a5650a957bcb27b64e217f57113bdbfd781cda934b28ddf5ca3386606df2fb91",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:18660",
+          "distance_m": 1.566913,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18660"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.021262
+  },
+  {
+    "id": "P076",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 2002?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:16294"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:2002",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "94a91dc617ba391bc866d04cdc423e3cf0687cedf3f21375dbf426056e3d1555",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:16294",
+          "distance_m": 3.620681,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:16294"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.043054
+  },
+  {
+    "id": "P077",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 2003?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:17243"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:2003",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "f4d1702c2a64a87228658c4ba72f5340aa0dc492c39ef692f6e8fd4f9915cf8c",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:17243",
+          "distance_m": 7.063271,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:17243"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.037065
+  },
+  {
+    "id": "P078",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 2004?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18005"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:2004",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "7a85504151bd239e30dcf08c65ab44fa4fe3702cc89acfe36f45a766a67357cd",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:18005",
+          "distance_m": 2.562361,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18005"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.036284
+  },
+  {
+    "id": "P079",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 2005?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18005"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:2005",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "a3090e91a858eea5346eed3c6bb6ea5e4cad471c5fbcf5d5f12fcb411c5c0f58",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:18005",
+          "distance_m": 2.34454,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18005"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.11444
+  },
+  {
+    "id": "P080",
+    "question": "Which FDOT segments are within 100 meters of Gainesville station 2006?",
+    "category": "candidate_lookup",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:17956"
+      ]
+    },
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:2006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "e9b2a94b3a9c044403b09230af7c581514020cdf2d4be9df37c66b019990b956",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:17956",
+          "distance_m": 1.643349,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:17956"
+      ]
+    },
+    "match": true,
+    "latency_ms": 0.056734
+  }
+]
