@@ -1,0 +1,2 @@
+name,state,type,size,running,queued,is_default,is_current,auto_suspend,auto_resume,available,provisioning,quiescing,other,created_on,resumed_on,updated_on,owner,comment,resource_monitor,actives,pendings,failed,suspended,uuid,owner_role_type,resource_constraint,generation,query_throughput_multiplier,max_query_performance_level,disabled_reasons,tables
+TG_DEMO_WH,SUSPENDED,STANDARD,X-Small,0,0,N,Y,60,true,,,,,2026-12-26 14:24:21.945 -0800,2026-12-26 22:49:00.338 -0800,2026-12-26 22:49:00.338 -0800,ACCOUNTADMIN,,null,0,0,0,1,341599912,ROLE,STANDARD_GEN_2,2,,,,
