@@ -1,0 +1,15 @@
+{
+  "snapshot_id": "e386b69be5a68d3be110",
+  "features": 834,
+  "station_points": 463,
+  "fdot_segments": 371,
+  "observations": 1760,
+  "observed": 435,
+  "unavailable": 1325,
+  "candidate_pairs": 638,
+  "stations_with_candidates": 391,
+  "unique_h3_cells": 341,
+  "radius_m": 100,
+  "canonical_associations_created": 0,
+  "source_scope": "fresh public bounded snapshot, not original canonical data"
+}

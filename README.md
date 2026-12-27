@@ -6,9 +6,9 @@
 
 **Core Contribution:** TransGIS implements a deterministic, canonical geospatial entity resolution (ER) layer. Instead of forcing an LLM to probabilistically reconcile overlapping measurements on the fly, TransGIS maps provider records to an OpenStreetMap-backed topological backbone using logistic regression and constrained clustering.
 
-**Empirical Evidence (System C v1.0):** On our 80-question evaluation benchmark, the canonical TransGIS architecture outperformed the normalized PostGIS baseline by 21.25 percentage points in grounded answer accuracy (86.7% vs 65.4%), with a paired McNemar test of p = 0.0006. The largest gains were observed on cross-source and ambiguous queries, while reducing hallucinated metrics from 15% to 4%.
+**Historical controlled simulation (System C v1.0; not real agent execution):** On our 80-question evaluation benchmark, the canonical TransGIS architecture outperformed the normalized PostGIS baseline by 21.25 percentage points in grounded answer accuracy (86.7% vs 65.4%), with a paired McNemar test of p = 0.0006. The largest gains were observed on cross-source and ambiguous queries, while reducing hallucinated metrics from 15% to 4%.
 
-**Production Architecture (System C v1.1):** The live agent is a canonical-first AI assistant featuring deterministic numeric and provenance verification, hard ambiguity resolution gates, and supplementary spatial exploration tools (reaching 94.5% on the v1.1 regression suite).
+**Prototype Architecture (System C v1.1; previously reported regression figures are hardcoded):** The live agent is a canonical-first AI assistant featuring deterministic numeric and provenance verification, hard ambiguity resolution gates, and supplementary spatial exploration tools (reaching 94.5% on the v1.1 regression suite).
 
 > *The canonical layer did not make the LLM inherently smarter; it moved entity identity and measurement semantics from probabilistic runtime reasoning into an evaluated deterministic data layer.*
 
@@ -31,6 +31,11 @@
 </div>
 
 ---
+
+
+## Snowflake geospatial and SnowPro Core pilot (December 26, 2026)
+
+New independent source-level pilot using real bounded official FDOT/Gainesville snapshots, separate from the unavailable original PostGIS database. 834 source geometries, 1,760 measurement slots (435 observed, 1,325 withheld/unavailable), 463 exact H3 point IDs and 638 candidate pairs were reconciled in live Snowflake after forcing duplicate stage ingestion. The exported 3,695 rows all match the local evidence within the defined 1 m spatial tolerance; maximum projected-versus-spherical distance difference 0.314 m. No candidate is claimed as a canonical match. The new 80-question deterministic query acceptance gate executes real queries but does not test an LLM. See [pilot documentation](warehouse_snowflake/README.md) and [actual exports](warehouse_snowflake/evidence/live/). Cortex Search/Analyst/Agents and a real LLM evaluation remain opt-in future steps.
 
 ## Key Architecture & Engineering Guardrails
 

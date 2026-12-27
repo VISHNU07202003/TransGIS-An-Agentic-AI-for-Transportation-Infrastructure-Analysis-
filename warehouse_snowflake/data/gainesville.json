@@ -1,0 +1,463 @@
+[{"station":"1000","street":"N MAIN ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.32454871717412,29.65991213468399]},"adt_2014":"16070","adt_2015":"0","adt_2016":"0"}
+,{"station":"1001","street":"N MAIN ST","block":"1200","the_geom":{"type":"Point","coordinates":[-82.32458341521964,29.66294157385959]},"adt_2014":"15881","adt_2015":"0","adt_2016":"0"}
+,{"station":"1002","street":"N MAIN ST","block":"1900","the_geom":{"type":"Point","coordinates":[-82.32389786657433,29.66964073503187]},"adt_2014":"15418","adt_2015":"0","adt_2016":"0"}
+,{"station":"1003","street":"N MAIN ST","block":"3700","the_geom":{"type":"Point","coordinates":[-82.31936445525942,29.68557613152471]},"adt_2014":"13880","adt_2015":"0","adt_2016":"0"}
+,{"station":"1006","street":"N MAIN ST","block":"4000","the_geom":{"type":"Point","coordinates":[-82.31937859840505,29.690140797111162]},"adt_2014":"6325","adt_2015":"0","adt_2016":"0"}
+,{"station":"2002","street":"NW 34TH ST","block":"4600","the_geom":{"type":"Point","coordinates":[-82.37227627430143,29.69671562768596]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2003","street":"NW 6TH ST","block":"1700","the_geom":{"type":"Point","coordinates":[-82.33092273078105,29.667714958148423]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2004","street":"NW 43RD ST","block":"1600","the_geom":{"type":"Point","coordinates":[-82.38899357012376,29.667198160931534]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2005","street":"NW 43RD ST","block":"2900","the_geom":{"type":"Point","coordinates":[-82.38899258517188,29.67990668398755]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2006","street":"NW 23RD AV","block":"1500","the_geom":{"type":"Point","coordinates":[-82.34106320511813,29.674007877677283]},"adt_2014":"10463","adt_2015":"0","adt_2016":"0"}
+,{"station":"2007","street":"NW 43RD ST","block":"4500","the_geom":{"type":"Point","coordinates":[-82.38887111373971,29.69617889601235]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2009","street":"NW 55TH ST","block":"1000","the_geom":{"type":"Point","coordinates":[-82.4015176293554,29.662398781806203]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2010","street":"NW 19TH ST","block":"3600","the_geom":{"type":"Point","coordinates":[-82.34742422259016,29.685662909569636]},"adt_2014":"2454","adt_2015":"0","adt_2016":"0"}
+,{"station":"2011","street":"NW 55TH ST","block":"2000","the_geom":{"type":"Point","coordinates":[-82.40152836588555,29.670853150050043]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2012","street":"NW 34TH ST","block":"2300","the_geom":{"type":"Point","coordinates":[-82.37236437335953,29.674026779970415]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2013","street":"NW 3RD AV","block":"400","the_geom":{"type":"Point","coordinates":[-82.32874824486974,29.65389358969202]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2014","street":"NW 2ND ST","block":"1400","the_geom":{"type":"Point","coordinates":[-82.32657964832495,29.664773630620704]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2015","street":"NW 5TH AV","block":"800","the_geom":{"type":"Point","coordinates":[-82.33299966383916,29.65566104409576]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2016","street":"NW 3RD ST","block":"500","the_geom":{"type":"Point","coordinates":[-82.32790969497944,29.655631330502466]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2017","street":"NW 8TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.33290649527108,29.652722720507434]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2018","street":"NW 5TH AV","block":"1700","the_geom":{"type":"Point","coordinates":[-82.34503115452424,29.655832798159476]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2019","street":"NW 10TH ST","block":"200","the_geom":{"type":"Point","coordinates":[-82.33499852405716,29.65333381600342]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2020","street":"NW 7TH AV","block":"1100","the_geom":{"type":"Point","coordinates":[-82.33638424874219,29.657528662035197]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2021","street":"NW 10TH ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.33509472419685,29.660471502051294]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2022","street":"NW 10TH AV","block":"300","the_geom":{"type":"Point","coordinates":[-82.32797907002715,29.661094344850785]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2023","street":"NW 10TH ST","block":"1100","the_geom":{"type":"Point","coordinates":[-82.33512414525573,29.662008994018343]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2024","street":"NW 12TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.33711620450663,29.652765103771642]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2025","street":"NW 10TH AV","block":"1000","the_geom":{"type":"Point","coordinates":[-82.33548759506523,29.661191626236533]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2026","street":"NW 12TH ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.33720004061138,29.66047895672697]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2027","street":"NW 10TH AV","block":"1600","the_geom":{"type":"Point","coordinates":[-82.3426203555165,29.661227372539248]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2028","street":"NW 15TH ST","block":"400","the_geom":{"type":"Point","coordinates":[-82.34177914202088,29.655092903498467]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2029","street":"NW 16TH TER","block":"1700","the_geom":{"type":"Point","coordinates":[-82.34323581707449,29.66763256937591]},"adt_2014":"5987","adt_2015":"0","adt_2016":"0"}
+,{"station":"2030","street":"NW 16TH AV","block":"500","the_geom":{"type":"Point","coordinates":[-82.33019865332936,29.666646082496683]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2031","street":"NW 17TH ST","block":"200","the_geom":{"type":"Point","coordinates":[-82.34476275846993,29.65371498920206]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2032","street":"NW 17TH ST","block":"500","the_geom":{"type":"Point","coordinates":[-82.34464648589487,29.656183250320243]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2033","street":"NW 16TH AV","block":"1700","the_geom":{"type":"Point","coordinates":[-82.34488904972005,29.66675414122669]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2034","street":"NW 18TH TER","block":"1100","the_geom":{"type":"Point","coordinates":[-82.3472067774787,29.662757758257435]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2035","street":"NW 22ND ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.3536018863958,29.65328322624414]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2036","street":"NW 16TH BV","block":"3600","the_geom":{"type":"Point","coordinates":[-82.3776516055475,29.66896515376927]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2037","street":"NW 22ND ST","block":"600","the_geom":{"type":"Point","coordinates":[-82.35362811056581,29.657051087073846]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2038","street":"NW 16TH BV","block":"4000","the_geom":{"type":"Point","coordinates":[-82.38484170887779,29.672192187570158]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2039","street":"NW 31ST DR","block":"900","the_geom":{"type":"Point","coordinates":[-82.36942574730773,29.661449057251474]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2040","street":"NW 30TH AV","block":"900","the_geom":{"type":"Point","coordinates":[-82.33422763145927,29.680108814707086]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2041","street":"NW 36TH ST","block":"700","the_geom":{"type":"Point","coordinates":[-82.37643692125236,29.65732011504958]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2042","street":"NW 38TH ST","block":"1400","the_geom":{"type":"Point","coordinates":[-82.3807672808476,29.665823432152493]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2043","street":"NW 29TH RD","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33978314357819,29.679020659372725]},"adt_2014":"1923","adt_2015":"0","adt_2016":"0"}
+,{"station":"2044","street":"NW 19TH ST","block":"4000","the_geom":{"type":"Point","coordinates":[-82.34734086768299,29.689986842262737]},"adt_2014":"1499","adt_2015":"0","adt_2016":"0"}
+,{"station":"2045","street":"NW 45TH AV","block":"2900","the_geom":{"type":"Point","coordinates":[-82.36616730974295,29.695977273732048]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2046","street":"NW 24TH BV","block":"4000","the_geom":{"type":"Point","coordinates":[-82.35819970385074,29.690796688268726]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2047","street":"NW 24TH BV","block":"5100","the_geom":{"type":"Point","coordinates":[-82.35867476710818,29.700860406110838]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2048","street":"NW 45TH AV","block":"1800","the_geom":{"type":"Point","coordinates":[-82.34658479040752,29.695875360244056]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2049","street":"NW 45TH AV","block":"1900","the_geom":{"type":"Point","coordinates":[-82.34778012563928,29.695840175359866]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2050","street":"NW 68TH AV","block":"2600","the_geom":{"type":"Point","coordinates":[-82.36190988131341,29.717096229407225]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2051","street":"NW 23RD TER","block":"3400","the_geom":{"type":"Point","coordinates":[-82.35713261193355,29.70678042855367]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2052","street":"NW 25TH TER","block":"3400","the_geom":{"type":"Point","coordinates":[-82.35996160470803,29.705344715135602]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2053","street":"NW 54TH AV","block":"3500","the_geom":{"type":"Point","coordinates":[-82.37199294438864,29.704333690882773]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2054","street":"NW 2ND AV","block":"400","the_geom":{"type":"Point","coordinates":[-82.32911255888216,29.653363785443577]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2056","street":"NW 6TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.33082221911437,29.65293184815131]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2058","street":"NW 2ND ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.32657483187434,29.653010721403913]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2059","street":"NW 43RD ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.3890668446207,29.66047912416147]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2060","street":"NW 43RD ST","block":"2400","the_geom":{"type":"Point","coordinates":[-82.38895771883716,29.6756569283757]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2061","street":"NW 43RD ST","block":"5400","the_geom":{"type":"Point","coordinates":[-82.38883852944237,29.705501549123316]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2062","street":"NW 53RD AV","block":"2600","the_geom":{"type":"Point","coordinates":[-82.36061040631694,29.703348245252954]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2063","street":"NW 53RD AV","block":"300","the_geom":{"type":"Point","coordinates":[-82.32650600594368,29.70322287287948]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2064","street":"NW 39TH AV","block":"3200","the_geom":{"type":"Point","coordinates":[-82.37001571720712,29.688627715105035]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2065","street":"NW 13TH ST","block":"1800","the_geom":{"type":"Point","coordinates":[-82.33920883935009,29.668801838227438]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2066","street":"NW 13TH ST","block":"2900","the_geom":{"type":"Point","coordinates":[-82.33909279458481,29.678953725148645]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2067","street":"NW 2ND ST","block":"2200","the_geom":{"type":"Point","coordinates":[-82.32666810831424,29.67332465988736]},"adt_2014":"1628","adt_2015":"0","adt_2016":"0"}
+,{"station":"2068","street":"NW 5TH TER","block":"0","the_geom":{"type":"Point","coordinates":[-82.33059240101956,29.65247942865364]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2069","street":"NW 2ND AV","block":"0","the_geom":{"type":"Point","coordinates":[-82.32533548372648,29.653319050709214]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2070","street":"NW 16TH AV","block":"900","the_geom":{"type":"Point","coordinates":[-82.33435848909531,29.666657903070572]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2071","street":"NW 16TH AV","block":"2300","the_geom":{"type":"Point","coordinates":[-82.35671822624752,29.66672788011259]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2072","street":"NW 22ND ST","block":"1400","the_geom":{"type":"Point","coordinates":[-82.35356282063964,29.66446167718036]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2073","street":"NW 8TH AV","block":"3400","the_geom":{"type":"Point","coordinates":[-82.37453730455428,29.65954339289267]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2074","street":"NW 8TH AV","block":"3100","the_geom":{"type":"Point","coordinates":[-82.36917968631182,29.659485182782824]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2075","street":"NW 8TH AV","block":"2000","the_geom":{"type":"Point","coordinates":[-82.3496874192228,29.659442171626043]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2076","street":"NW 8TH AV","block":"600","the_geom":{"type":"Point","coordinates":[-82.3313312403746,29.65943004910939]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2077","street":"NW 8TH AV","block":"4300","the_geom":{"type":"Point","coordinates":[-82.3900517748709,29.659584995332544]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2080","street":"NW 67TH PL","block":"2100","the_geom":{"type":"Point","coordinates":[-82.35259064010347,29.71624026343888]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2081","street":"NW 62ND AV","block":"2600","the_geom":{"type":"Point","coordinates":[-82.36127014056011,29.71172950060858]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2082","street":"NW 23RD TER","block":"6400","the_geom":{"type":"Point","coordinates":[-82.35908489036709,29.71495899949046]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2083","street":"NW 23RD ST","block":"500","the_geom":{"type":"Point","coordinates":[-82.35671246116708,29.65582505680743]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2090","street":"NW 62ND ST","block":"400","the_geom":{"type":"Point","coordinates":[-82.40886334937788,29.6566170007346]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2091","street":"NW 1ST ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.32398665942037,29.652369462807844]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2092","street":"NW 18TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.34630572132903,29.65259013125355]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2093","street":"NW 57TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.40363712263665,29.65998333081362]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2094","street":"NW 69TH TER","block":"800","the_geom":{"type":"Point","coordinates":[-82.4163966630873,29.660207505668414]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2095","street":"NW 1ST AV","block":"0","the_geom":{"type":"Point","coordinates":[-82.32515691688356,29.65269988831243]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2096","street":"NW 3RD AV","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33974829196964,29.653924383795577]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2097","street":"NW 3RD AV","block":"1200","the_geom":{"type":"Point","coordinates":[-82.33783453566957,29.653913591819904]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2098","street":"NW 5TH AV","block":"500","the_geom":{"type":"Point","coordinates":[-82.33052348814222,29.655652130865427]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2099","street":"NW 7TH AV","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33969335007676,29.65755959645129]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2100","street":"NW 4TH ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.32883976966637,29.6604514084021]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2101","street":"NW 4TH ST","block":"700","the_geom":{"type":"Point","coordinates":[-82.32876072286783,29.658590234231166]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2102","street":"NW 18TH TER","block":"700","the_geom":{"type":"Point","coordinates":[-82.34721281397994,29.65835254631143]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2103","street":"NW 22ND ST","block":"1600","the_geom":{"type":"Point","coordinates":[-82.3527421207095,29.667115967977796]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2104","street":"NW 55TH ST","block":"2300","the_geom":{"type":"Point","coordinates":[-82.40149039034095,29.674535098702613]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2105","street":"NW 19TH LN","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33977146712881,29.670238556959408]},"adt_2014":"1695","adt_2015":"0","adt_2016":"0"}
+,{"station":"2106","street":"NW 51ST ST","block":"2300","the_geom":{"type":"Point","coordinates":[-82.39729582498494,29.675994076559036]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2107","street":"NW 29TH TER","block":"3900","the_geom":{"type":"Point","coordinates":[-82.36594545011951,29.68942423468614]},"adt_2014":"2427","adt_2015":"0","adt_2016":"0"}
+,{"station":"2108","street":"NW 41ST ST","block":"2300","the_geom":{"type":"Point","coordinates":[-82.38621657668807,29.674851410176856]},"adt_2014":"4840","adt_2015":"0","adt_2016":"0"}
+,{"station":"2109","street":"NW 25TH PL","block":"4200","the_geom":{"type":"Point","coordinates":[-82.38777627141579,29.676881461561795]},"adt_2014":"1782","adt_2015":"0","adt_2016":"0"}
+,{"station":"2110","street":"NW 28TH LN","block":"4200","the_geom":{"type":"Point","coordinates":[-82.38779579768925,29.679508661526047]},"adt_2014":"2552","adt_2015":"0","adt_2016":"0"}
+,{"station":"2111","street":"OAKSMALL 66TH ST ENT","block":"0","the_geom":{"type":"Point","coordinates":[-82.4122786122555,29.658832485394356]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2112","street":"NFRMC ENT","block":"0","the_geom":{"type":"Point","coordinates":[-82.41229177928503,29.66056824662272]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2113","street":"OAKS MALL PLAZA ENT","block":"0","the_geom":{"type":"Point","coordinates":[-82.41371538638296,29.658855458192754]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2114","street":"SUBWAY N NEWBERRY","block":"0","the_geom":{"type":"Point","coordinates":[-82.41373092173512,29.660479364681237]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2115","street":"ROYAL PARK ENT","block":"0","the_geom":{"type":"Point","coordinates":[-82.38083740353254,29.652774467778617]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2116","street":"LOWES NW 13TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.33927868653261,29.676567221272762]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2117","street":"WALMART NW 13TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.33893423850115,29.676561519818915]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2118","street":"SAMS NW 13TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.33894901972265,29.679222341830098]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2119","street":"NW 60TH ST","block":"700","the_geom":{"type":"Point","coordinates":[-82.40640319593078,29.657756065390416]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"2120","street":"NW 23RD BV","block":"2700","the_geom":{"type":"Point","coordinates":[-82.34879401895046,29.677565660145497]},"adt_2014":"7307","adt_2015":"0","adt_2016":"0"}
+,{"station":"2121","street":"NW 31ST AV","block":"2300","the_geom":{"type":"Point","coordinates":[-82.35603102618732,29.681300357841582]},"adt_2014":"6182","adt_2015":"0","adt_2016":"0"}
+,{"station":"2122","street":"NW 31ST BV","block":"3100","the_geom":{"type":"Point","coordinates":[-82.37004136076908,29.68205218869196]},"adt_2014":"6444","adt_2015":"0","adt_2016":"0"}
+,{"station":"2151","street":"NW 7TH AV","block":"1200","the_geom":{"type":"Point","coordinates":[-82.3386575935044,29.657604696343938]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3000","street":"NE 8TH AV","block":"400","the_geom":{"type":"Point","coordinates":[-82.32157451342955,29.65928103798052]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3001","street":"NE 8TH AV","block":"900","the_geom":{"type":"Point","coordinates":[-82.31403574951608,29.65935298665613]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3002","street":"NE 8TH AV","block":"2000","the_geom":{"type":"Point","coordinates":[-82.29850283657007,29.65921920248032]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3003","street":"NE 10TH AV","block":"800","the_geom":{"type":"Point","coordinates":[-82.31561551977246,29.66077947549866]},"adt_2014":"415","adt_2015":"0","adt_2016":"0"}
+,{"station":"3004","street":"NE 2ND ST","block":"1600","the_geom":{"type":"Point","coordinates":[-82.32182664639902,29.667831632636506]},"adt_2014":"1866","adt_2015":"0","adt_2016":"0"}
+,{"station":"3005","street":"NE 16TH AV","block":"1100","the_geom":{"type":"Point","coordinates":[-82.31101676245719,29.6665454764692]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3006","street":"NE BOULEVARD","block":"400","the_geom":{"type":"Point","coordinates":[-82.31960274000043,29.65495530773968]},"adt_2014":"390","adt_2015":"0","adt_2016":"0"}
+,{"station":"3007","street":"NE 7TH ST","block":"600","the_geom":{"type":"Point","coordinates":[-82.31741733578936,29.657261007520617]},"adt_2014":"1229","adt_2015":"0","adt_2016":"0"}
+,{"station":"3008","street":"NE 28TH AV","block":"900","the_geom":{"type":"Point","coordinates":[-82.31447228435795,29.677564092627478]},"adt_2014":"1380","adt_2015":"0","adt_2016":"0"}
+,{"station":"3009","street":"NE 7TH ST","block":"1000","the_geom":{"type":"Point","coordinates":[-82.31740721908048,29.66128582914609]},"adt_2014":"648","adt_2015":"0","adt_2016":"0"}
+,{"station":"3010","street":"NE 31ST AV","block":"700","the_geom":{"type":"Point","coordinates":[-82.3168878548681,29.681410627246766]},"adt_2014":"1452","adt_2015":"0","adt_2016":"0"}
+,{"station":"3011","street":"NE 7TH ST","block":"1900","the_geom":{"type":"Point","coordinates":[-82.3173667095134,29.669963327904732]},"adt_2014":"322","adt_2015":"0","adt_2016":"0"}
+,{"station":"3012","street":"NE 31ST AV","block":"1600","the_geom":{"type":"Point","coordinates":[-82.30365761197261,29.68139585091003]},"adt_2014":"1564","adt_2015":"0","adt_2016":"0"}
+,{"station":"3013","street":"NE 9TH ST","block":"600","the_geom":{"type":"Point","coordinates":[-82.31477727732512,29.65744139246861]},"adt_2014":"5481","adt_2015":"0","adt_2016":"0"}
+,{"station":"3014","street":"NE 39TH AV","block":"1100","the_geom":{"type":"Point","coordinates":[-82.31168731604082,29.688458261753446]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3015","street":"NE 15TH ST","block":"3100","the_geom":{"type":"Point","coordinates":[-82.30580406901224,29.683063580990442]},"adt_2014":"11","adt_2015":"0","adt_2016":"0"}
+,{"station":"3016","street":"NE 9TH ST","block":"1900","the_geom":{"type":"Point","coordinates":[-82.3147675197387,29.669749292664]},"adt_2014":"3752","adt_2015":"0","adt_2016":"0"}
+,{"station":"3017","street":"NE 9TH ST","block":"2300","the_geom":{"type":"Point","coordinates":[-82.31479975025705,29.674212571393948]},"adt_2014":"2288","adt_2015":"0","adt_2016":"0"}
+,{"station":"3018","street":"NE 15TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.30583913755491,29.652484042732848]},"adt_2014":"3568","adt_2015":"0","adt_2016":"0"}
+,{"station":"3019","street":"NE 15TH ST","block":"1800","the_geom":{"type":"Point","coordinates":[-82.30584813224148,29.668976429606293]},"adt_2014":"3168","adt_2015":"0","adt_2016":"0"}
+,{"station":"3020","street":"NE 25TH ST","block":"600","the_geom":{"type":"Point","coordinates":[-82.29230678160911,29.65737237841531]},"adt_2014":"5828","adt_2015":"0","adt_2016":"0"}
+,{"station":"3021","street":"NE BOULEVARD","block":"900","the_geom":{"type":"Point","coordinates":[-82.32169281242678,29.6604243666486]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3022","street":"NE 2ND AV","block":"200","the_geom":{"type":"Point","coordinates":[-82.32278348495672,29.65333630131199]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3023","street":"NE 23RD AV","block":"1400","the_geom":{"type":"Point","coordinates":[-82.30703623367026,29.673858538515688]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3024","street":"NE 16TH AV","block":"400","the_geom":{"type":"Point","coordinates":[-82.32088183650184,29.666580474732566]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3025","street":"NE 1ST ST","block":"400","the_geom":{"type":"Point","coordinates":[-82.3239713846038,29.65501253877602]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3026","street":"NE 3RD ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.32239204008054,29.65233430551271]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3027","street":"NE 9TH ST","block":"1400","the_geom":{"type":"Point","coordinates":[-82.31480406076365,29.664978457323418]},"adt_2014":"4971","adt_2015":"0","adt_2016":"0"}
+,{"station":"3028","street":"NE 15TH ST","block":"3000","the_geom":{"type":"Point","coordinates":[-82.30586369627056,29.680879459826656]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3031","street":"NE 15TH ST","block":"4100","the_geom":{"type":"Point","coordinates":[-82.3057451894602,29.691694429508274]},"adt_2014":"2646","adt_2015":"0","adt_2016":"0"}
+,{"station":"3032","street":"NE 1ST AV","block":"0","the_geom":{"type":"Point","coordinates":[-82.32473904489231,29.65270489691562]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3033","street":"NE 4TH AV","block":"0","the_geom":{"type":"Point","coordinates":[-82.3247445520358,29.654689783017602]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3034","street":"NE 2ND WAY","block":"3900","the_geom":{"type":"Point","coordinates":[-82.3225003461441,29.688732367349008]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3035","street":"NE 2ND ST","block":"3800","the_geom":{"type":"Point","coordinates":[-82.32230969470022,29.68651738430678]},"adt_2014":"1163","adt_2015":"0","adt_2016":"0"}
+,{"station":"3036","street":"NE 9TH AV","block":"600","the_geom":{"type":"Point","coordinates":[-82.31797078529476,29.660064958551697]},"adt_2014":"217","adt_2015":"0","adt_2016":"0"}
+,{"station":"3037","street":"NE BOULEVARD","block":"0","the_geom":{"type":"Point","coordinates":[-82.3243904864544,29.661089135885437]},"adt_2014":"2553","adt_2015":"0","adt_2016":"0"}
+,{"station":"3038","street":"NE 12TH ST","block":"1800","the_geom":{"type":"Point","coordinates":[-82.31027315357233,29.668751510270656]},"adt_2014":"1422","adt_2015":"0","adt_2016":"0"}
+,{"station":"3039","street":"NE 1ST BV","block":"2000","the_geom":{"type":"Point","coordinates":[-82.32346673747865,29.671542747262173]},"adt_2014":"252","adt_2015":"0","adt_2016":"0"}
+,{"station":"3040","street":"NE 1ST BV","block":"2600","the_geom":{"type":"Point","coordinates":[-82.32098672352195,29.67615458263401]},"adt_2014":"528","adt_2015":"0","adt_2016":"0"}
+,{"station":"3052","street":"NE 12TH AV","block":"1800","the_geom":{"type":"Point","coordinates":[-82.30303621894424,29.663190182213445]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"3151","street":"NE 14TH ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.30708631781125,29.66019415379511]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4000","street":"SW 2ND AV","block":"2200","the_geom":{"type":"Point","coordinates":[-82.35344803122003,29.651244785152638]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4001","street":"SW 6TH ST","block":"1000","the_geom":{"type":"Point","coordinates":[-82.330839854936,29.642358744948673]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4002","street":"SW 6TH ST","block":"600","the_geom":{"type":"Point","coordinates":[-82.3313031239218,29.646455041537994]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4003","street":"SW 6TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.33082960989609,29.65152263563529]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4004","street":"SW 3RD ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.32785007281907,29.65094374921507]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4005","street":"SW 2ND AV","block":"300","the_geom":{"type":"Point","coordinates":[-82.32844937761364,29.65027042567705]},"adt_2014":"4892","adt_2015":"0","adt_2016":"0"}
+,{"station":"4006","street":"SW 2ND AV","block":"100","the_geom":{"type":"Point","coordinates":[-82.3260408884679,29.650285503770426]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4007","street":"SW 4TH AV","block":"500","the_geom":{"type":"Point","coordinates":[-82.32999427664481,29.648311992708454]},"adt_2014":"3951","adt_2015":"0","adt_2016":"0"}
+,{"station":"4008","street":"SW 4TH AV","block":"0","the_geom":{"type":"Point","coordinates":[-82.32526865249885,29.648390268541082]},"adt_2014":"3544","adt_2015":"0","adt_2016":"0"}
+,{"station":"4009","street":"SW 34TH ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.37242369870069,29.644524672588435]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4010","street":"SW 36TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.37653434090183,29.65132818776924]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4011","street":"SW 12TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.33714695187439,29.650970648426174]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4012","street":"SW 10TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.33504094070715,29.650935731223814]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4013","street":"SW 8TH AV","block":"1200","the_geom":{"type":"Point","coordinates":[-82.33730329626339,29.64492680600605]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4014","street":"SW 16TH ST","block":"1400","the_geom":{"type":"Point","coordinates":[-82.34293968584787,29.637519319294597]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4015","street":"SW 2ND AV","block":"900","the_geom":{"type":"Point","coordinates":[-82.33415313068517,29.65024187266962]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4016","street":"SW 10TH ST","block":"500","the_geom":{"type":"Point","coordinates":[-82.33504285773319,29.64738676818085]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4017","street":"SW 12TH ST","block":"400","the_geom":{"type":"Point","coordinates":[-82.33708191086058,29.64826104456137]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4018","street":"SW 4TH AV","block":"600","the_geom":{"type":"Point","coordinates":[-82.33143581799708,29.648334622860375]},"adt_2014":"4198","adt_2015":"0","adt_2016":"0"}
+,{"station":"4019","street":"SW 5TH AV","block":"900","the_geom":{"type":"Point","coordinates":[-82.33381106097654,29.64751968048896]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4020","street":"SW 9TH RD","block":"1100","the_geom":{"type":"Point","coordinates":[-82.33629175061623,29.643004098143578]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4021","street":"SW 5TH TER","block":"0","the_geom":{"type":"Point","coordinates":[-82.33046360718029,29.65151694431364]},"adt_2014":"163","adt_2015":"0","adt_2016":"0"}
+,{"station":"4022","street":"SW DEPOT AV","block":"400","the_geom":{"type":"Point","coordinates":[-82.32909942631777,29.643914301663642]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4029","street":"SW 62ND BV","block":"1100","the_geom":{"type":"Point","coordinates":[-82.39822058509348,29.641897687217302]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4030","street":"SW 1ST ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.32584803039796,29.651549675800446]},"adt_2014":"566","adt_2015":"0","adt_2016":"0"}
+,{"station":"4031","street":"SW 8TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.33294332189861,29.651667677630048]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4032","street":"SW 38TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.38089923137287,29.651664330103817]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4034","street":"SW 1ST AV","block":"0","the_geom":{"type":"Point","coordinates":[-82.32530697560838,29.65105869870435]},"adt_2014":"1158","adt_2015":"0","adt_2016":"0"}
+,{"station":"4035","street":"SW 25TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.360505895694,29.6514915684933]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4036","street":"SW DEPOT AV","block":"1000","the_geom":{"type":"Point","coordinates":[-82.3351522718826,29.64283698069221]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4037","street":"SW 11TH ST","block":"800","the_geom":{"type":"Point","coordinates":[-82.33576618170767,29.644518828424996]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4038","street":"SW 11TH ST","block":"1000","the_geom":{"type":"Point","coordinates":[-82.33590691408868,29.641425237455437]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4039","street":"SW 18TH ST","block":"1600","the_geom":{"type":"Point","coordinates":[-82.3457174973807,29.63780984325336]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4040","street":"SW 14TH DR","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33970633115287,29.624251821577467]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4041","street":"BUCKMAN DR","block":"0","the_geom":{"type":"Point","coordinates":[-82.34469673764748,29.651879480262114]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4042","street":"FLETCHER DR","block":"0","the_geom":{"type":"Point","coordinates":[-82.3462767307188,29.651882764079165]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4043","street":"GALE LEMERAND DR","block":"0","the_geom":{"type":"Point","coordinates":[-82.3498007810479,29.651661151539297]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4044","street":"VILLAGE DRIVE","block":"200","the_geom":{"type":"Point","coordinates":[-82.36033654683357,29.649244473947387]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4045","street":"STADIUM RD","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33974988250665,29.64857017801256]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4046","street":"MUSEUM RD","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33960981158839,29.644858622613995]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4047","street":"DIAMOND RD","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33966349118643,29.643655213619155]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4048","street":"CENTER DR AT ARCHER","block":"0","the_geom":{"type":"Point","coordinates":[-82.34620666254717,29.638677641944756]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4049","street":"NEWELL DR AT ARCHER","block":"0","the_geom":{"type":"Point","coordinates":[-82.34201180991926,29.640006409158993]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4050","street":"RADIO RD","block":"3300","the_geom":{"type":"Point","coordinates":[-82.3699097488313,29.64221787718829]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4051","street":"HULL RD","block":"3300","the_geom":{"type":"Point","coordinates":[-82.36969002022475,29.63760950228879]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4052","street":"VA HOSPITAL ENT","block":"0","the_geom":{"type":"Point","coordinates":[-82.34593982103797,29.6354731894547]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4053","street":"HRS FACILITY ENT","block":"0","the_geom":{"type":"Point","coordinates":[-82.34559809513281,29.634638222320916]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4054","street":"UNIVERSITY CTR HOTEL","block":"0","the_geom":{"type":"Point","coordinates":[-82.3417306796387,29.639185618371652]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4055","street":"CREEKSIDE MALL ENT","block":"0","the_geom":{"type":"Point","coordinates":[-82.37646638224672,29.64946028871882]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4056","street":"UNION RD","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33976690079098,29.650253931697254]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4057","street":"INNER RD","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33988782066496,29.647295905462112]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4058","street":"GALE LEM AT ARCHER","block":"0","the_geom":{"type":"Point","coordinates":[-82.35023036428741,29.63725983686967]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4059","street":"GALE LEM AT ARCHER S","block":"0","the_geom":{"type":"Point","coordinates":[-82.3501721367394,29.636243348184177]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4060","street":"SHEALY DR","block":"1600","the_geom":{"type":"Point","coordinates":[-82.35132319380618,29.635319596522777]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4061","street":"SHEALY DR","block":"1700","the_geom":{"type":"Point","coordinates":[-82.35122400989115,29.63448732448247]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4062","street":"SW 23RD TER","block":"2200","the_geom":{"type":"Point","coordinates":[-82.36144477246701,29.63023035119853]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4063","street":"SW 23RD TER","block":"4000","the_geom":{"type":"Point","coordinates":[-82.35517503949801,29.61426419387327]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4064","street":"SW OLD ARCHER RD","block":"2600","the_geom":{"type":"Point","coordinates":[-82.36265430687673,29.63137970309924]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4065","street":"SW OLD ARCHER RD","block":"2500","the_geom":{"type":"Point","coordinates":[-82.36039107430317,29.632506530442512]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4066","street":"SW 35TH PL","block":"3300","the_geom":{"type":"Point","coordinates":[-82.37164768448814,29.621732541461373]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4067","street":"SW 35TH PL","block":"2300","the_geom":{"type":"Point","coordinates":[-82.35688474177125,29.620201703434976]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4068","street":"SW 37TH BV","block":"3600","the_geom":{"type":"Point","coordinates":[-82.37771677686163,29.617696352201037]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4070","street":"SW 52ND ST","block":"2200","the_geom":{"type":"Point","coordinates":[-82.39839829425422,29.638689667792523]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4071","street":"SW 24TH AV","block":"4200","the_geom":{"type":"Point","coordinates":[-82.38746026145441,29.63025559193269]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4072","street":"SW 27TH ST","block":"3500","the_geom":{"type":"Point","coordinates":[-82.36279742572025,29.618875141436103]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4073","street":"SW 47TH AV","block":"3400","the_geom":{"type":"Point","coordinates":[-82.37215828376532,29.609160703890247]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4074","street":"SW 37TH BV","block":"4000","the_geom":{"type":"Point","coordinates":[-82.3816839856931,29.62235110483319]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"4075","street":"SW 40TH BV","block":"3700","the_geom":{"type":"Point","coordinates":[-82.38315653415087,29.61738935993866]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5000","street":"SE 4TH ST","block":"700","the_geom":{"type":"Point","coordinates":[-82.32144508612399,29.64474121321032]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5001","street":"SE 2ND AV","block":"900","the_geom":{"type":"Point","coordinates":[-82.31463553979293,29.65001063490946]},"adt_2014":"1093","adt_2015":"0","adt_2016":"0"}
+,{"station":"5002","street":"SE 4TH AV","block":"900","the_geom":{"type":"Point","coordinates":[-82.31467471905611,29.64822534943715]},"adt_2014":"2354","adt_2015":"0","adt_2016":"0"}
+,{"station":"5003","street":"SE 7TH ST","block":"300","the_geom":{"type":"Point","coordinates":[-82.31790928762992,29.648804746611013]},"adt_2014":"1292","adt_2015":"0","adt_2016":"0"}
+,{"station":"5004","street":"SE 7TH AV","block":"1000","the_geom":{"type":"Point","coordinates":[-82.31292439465633,29.64577975481136]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5005","street":"SE 4TH ST","block":"1300","the_geom":{"type":"Point","coordinates":[-82.31841144783641,29.63869281260048]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5006","street":"SE 9TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.31476127423225,29.651588570942547]},"adt_2014":"2577","adt_2015":"0","adt_2016":"0"}
+,{"station":"5007","street":"SE DEPOT AV","block":"100","the_geom":{"type":"Point","coordinates":[-82.32360551299179,29.64497779841882]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5008","street":"SE 15TH ST","block":"600","the_geom":{"type":"Point","coordinates":[-82.30581238680742,29.646237767291595]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5009","street":"SE 15TH ST","block":"800","the_geom":{"type":"Point","coordinates":[-82.30586678801372,29.64405043933458]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5010","street":"SE 2ND AV","block":"100","the_geom":{"type":"Point","coordinates":[-82.32348922022577,29.650298657425466]},"adt_2014":"4305","adt_2015":"0","adt_2016":"0"}
+,{"station":"5011","street":"SE 3RD ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.32241892438341,29.651576485916397]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5012","street":"SE 3RD ST","block":"400","the_geom":{"type":"Point","coordinates":[-82.32233287654857,29.64817826345376]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5013","street":"SE 4TH AV","block":"300","the_geom":{"type":"Point","coordinates":[-82.3218882228983,29.648345935702235]},"adt_2014":"3400","adt_2015":"0","adt_2016":"0"}
+,{"station":"5014","street":"SE 5TH AV","block":"200","the_geom":{"type":"Point","coordinates":[-82.32271651275968,29.647134111838326]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5015","street":"SE HAWTHORNE RD","block":"1400","the_geom":{"type":"Point","coordinates":[-82.30610634259111,29.651373336078457]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5016","street":"SE 2ND AV","block":"600","the_geom":{"type":"Point","coordinates":[-82.31876027186367,29.6502197094395]},"adt_2014":"1449","adt_2015":"0","adt_2016":"0"}
+,{"station":"5017","street":"SE 7TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.31778694558068,29.650728715618403]},"adt_2014":"1757","adt_2015":"0","adt_2016":"0"}
+,{"station":"5018","street":"SE 3RD AV","block":"1200","the_geom":{"type":"Point","coordinates":[-82.31013470357185,29.648674527706852]},"adt_2014":"2238","adt_2015":"0","adt_2016":"0"}
+,{"station":"5019","street":"SE 3RD AV","block":"1600","the_geom":{"type":"Point","coordinates":[-82.30370956574804,29.64916187651646]},"adt_2014":"2002","adt_2015":"0","adt_2016":"0"}
+,{"station":"5020","street":"SE 15TH ST","block":"200","the_geom":{"type":"Point","coordinates":[-82.30582121487562,29.649757690865105]},"adt_2014":"3620","adt_2015":"0","adt_2016":"0"}
+,{"station":"5021","street":"SE 15TH ST","block":"2000","the_geom":{"type":"Point","coordinates":[-82.3058939439791,29.633720434663672]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5022","street":"SE 15TH ST","block":"2400","the_geom":{"type":"Point","coordinates":[-82.30586328877683,29.629653524227432]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5023","street":"SE 4TH ST","block":"1900","the_geom":{"type":"Point","coordinates":[-82.31614243481617,29.63431257281548]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5024","street":"SE 7TH AV","block":"1300","the_geom":{"type":"Point","coordinates":[-82.30827427593125,29.64577178131923]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"5028","street":"SE 1ST AV","block":"0","the_geom":{"type":"Point","coordinates":[-82.32455520907567,29.651051816589302]},"adt_2014":"1491","adt_2015":"0","adt_2016":"0"}
+,{"station":"5029","street":"SE 18TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.30159010282658,29.650737045231125]},"adt_2014":"1281","adt_2015":"0","adt_2016":"0"}
+,{"station":"5030","street":"SE 24TH ST","block":"400","the_geom":{"type":"Point","coordinates":[-82.2933767891718,29.647186014853574]},"adt_2014":"4758","adt_2015":"0","adt_2016":"0"}
+,{"station":"5031","street":"SE 8TH AV","block":"1500","the_geom":{"type":"Point","coordinates":[-82.30499305753965,29.644557852393184]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6000","street":"NW 39TH AV","block":"4500","the_geom":{"type":"Point","coordinates":[-82.39221352640658,29.68866446343247]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6001","street":"NW 39TH AV","block":"4200","the_geom":{"type":"Point","coordinates":[-82.38825678683021,29.68866094686011]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6002","street":"NW 39TH AV","block":"2200","the_geom":{"type":"Point","coordinates":[-82.35514251402498,29.68850958562831]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6003","street":"NW 39TH AV","block":"1300","the_geom":{"type":"Point","coordinates":[-82.3394663337898,29.688513410907404]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6004","street":"NW 39TH AV","block":"1000","the_geom":{"type":"Point","coordinates":[-82.3351437951166,29.688520983393268]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6005","street":"NW 39TH AV","block":"500","the_geom":{"type":"Point","coordinates":[-82.33004070104234,29.68851692445569]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6006","street":"NE 39TH AV","block":"700","the_geom":{"type":"Point","coordinates":[-82.31648564861315,29.68841031596458]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6007","street":"NE 39TH AV","block":"2200","the_geom":{"type":"Point","coordinates":[-82.29037923966831,29.68560859962932]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6008","street":"NE 39TH AV","block":"2700","the_geom":{"type":"Point","coordinates":[-82.28742132304524,29.684073240392156]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6009","street":"NE 39TH AV","block":"8000","the_geom":{"type":"Point","coordinates":[-82.22773591910777,29.687906585108017]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6012","street":"NW 23RD AV","block":"1200","the_geom":{"type":"Point","coordinates":[-82.33851105023625,29.673970730314775]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6013","street":"NW 23RD AV","block":"500","the_geom":{"type":"Point","coordinates":[-82.33017028706634,29.673926989025727]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6014","street":"NE 23RD AV","block":"200","the_geom":{"type":"Point","coordinates":[-82.32053860923398,29.673880081246576]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6015","street":"NE 23RD AV","block":"1300","the_geom":{"type":"Point","coordinates":[-82.30838381831491,29.67382416582326]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6016","street":"NE 23RD AV","block":"2000","the_geom":{"type":"Point","coordinates":[-82.29851319184095,29.673798620975454]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6018","street":"NW 8TH AV","block":"500","the_geom":{"type":"Point","coordinates":[-82.33048717099807,29.65941725299588]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6020","street":"W NEWBERRY RD","block":"7900","the_geom":{"type":"Point","coordinates":[-82.42778627864767,29.659752975259824]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6021","street":"W NEWBERRY RD","block":"5800","the_geom":{"type":"Point","coordinates":[-82.4052878775725,29.659612210085662]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6022","street":"W NEWBERRY RD","block":"4200","the_geom":{"type":"Point","coordinates":[-82.3883495731395,29.655091277954693]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6023","street":"W NEWBERRY RD","block":"3800","the_geom":{"type":"Point","coordinates":[-82.38149105628676,29.65258486645023]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6024","street":"W UNIVERSITY AV","block":"3400","the_geom":{"type":"Point","coordinates":[-82.37334989452597,29.652024772997823]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6025","street":"W UNIVERSITY AV","block":"3300","the_geom":{"type":"Point","coordinates":[-82.37177676940627,29.652151903579597]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6026","street":"W UNIVERSITY AV","block":"2200","the_geom":{"type":"Point","coordinates":[-82.35407975459702,29.652077250163682]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6027","street":"W UNIVERSITY AV","block":"1800","the_geom":{"type":"Point","coordinates":[-82.34703189597141,29.652120839015957]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6028","street":"W UNIVERSITY AV","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33998528978718,29.652065726721386]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6029","street":"W UNIVERSITY AV","block":"1200","the_geom":{"type":"Point","coordinates":[-82.33871978355539,29.652066818034058]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6030","street":"W UNIVERSITY AV","block":"400","the_geom":{"type":"Point","coordinates":[-82.32897415995976,29.652016607166583]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6031","street":"E UNIVERSITY AV","block":"0","the_geom":{"type":"Point","coordinates":[-82.32436856771409,29.65196387490367]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6032","street":"E UNIVERSITY AV","block":"200","the_geom":{"type":"Point","coordinates":[-82.32288283056874,29.65197967394236]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6033","street":"E UNIVERSITY AV","block":"700","the_geom":{"type":"Point","coordinates":[-82.31692274630095,29.651951429845745]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6034","street":"E UNIVERSITY AV","block":"1000","the_geom":{"type":"Point","coordinates":[-82.31263866989363,29.651942923699863]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6035","street":"E UNIVERSITY AV","block":"1200","the_geom":{"type":"Point","coordinates":[-82.30966979568232,29.65195243234924]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6036","street":"E UNIVERSITY AV","block":"1500","the_geom":{"type":"Point","coordinates":[-82.3052351985246,29.65192873718273]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6037","street":"E UNIVERSITY AV","block":"2700","the_geom":{"type":"Point","coordinates":[-82.2892079741014,29.651889459939948]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6038","street":"NE 55TH BV","block":"100","the_geom":{"type":"Point","coordinates":[-82.25929945673556,29.652934162721753]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6040","street":"SW 2ND AV","block":"3200","the_geom":{"type":"Point","coordinates":[-82.37102400059557,29.650396107464772]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6041","street":"SW 2ND AV","block":"2100","the_geom":{"type":"Point","coordinates":[-82.35348525135967,29.651182310936345]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6042","street":"SE HAWTHORNE RD","block":"1600","the_geom":{"type":"Point","coordinates":[-82.30434898436597,29.650494234330385]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6043","street":"SE HAWTHORNE RD","block":"2600","the_geom":{"type":"Point","coordinates":[-82.28987235907746,29.64316964761187]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6044","street":"SE HAWTHORNE RD","block":"2700","the_geom":{"type":"Point","coordinates":[-82.28876450078943,29.642643577771807]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6045","street":"SW ARCHER RD","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33971891725739,29.641531529268633]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6046","street":"SW ARCHER RD","block":"2000","the_geom":{"type":"Point","coordinates":[-82.34784030125904,29.637593880393332]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6047","street":"SW ARCHER RD","block":"2200","the_geom":{"type":"Point","coordinates":[-82.35465685493432,29.635162229617805]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6048","street":"SW ARCHER RD","block":"3300","the_geom":{"type":"Point","coordinates":[-82.371772410213,29.627410269144566]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6049","street":"SW ARCHER RD","block":"3400","the_geom":{"type":"Point","coordinates":[-82.37454755902252,29.625178446173518]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6050","street":"SW ARCHER RD","block":"3900","the_geom":{"type":"Point","coordinates":[-82.38301186470159,29.618919695085303]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6051","street":"SW ARCHER RD","block":"4300","the_geom":{"type":"Point","coordinates":[-82.38957939547616,29.615472090220283]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6052","street":"SW ARCHER RD","block":"6300","the_geom":{"type":"Point","coordinates":[-82.40923433916922,29.605246158813536]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6054","street":"SW ARCHER RD","block":"7500","the_geom":{"type":"Point","coordinates":[-82.42151131302529,29.598805592876953]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6055","street":"SW 16TH AV","block":"2100","the_geom":{"type":"Point","coordinates":[-82.35336035236398,29.635178225584557]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6056","street":"SW 16TH AV","block":"1400","the_geom":{"type":"Point","coordinates":[-82.34020290427526,29.636450880772706]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6057","street":"SW 16TH AV","block":"1200","the_geom":{"type":"Point","coordinates":[-82.3383083558361,29.636460128762867]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6058","street":"SW 16TH AV","block":"300","the_geom":{"type":"Point","coordinates":[-82.32831214623624,29.636110394523673]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6059","street":"SE 16TH AV","block":"100","the_geom":{"type":"Point","coordinates":[-82.32685968514625,29.635062243048015]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6060","street":"I-75 N OF NEWBERRY","block":"0","the_geom":{"type":"Point","coordinates":[-82.43281759597869,29.675036627040665]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6061","street":"I-75 S OF NEWBERRY","block":"0","the_geom":{"type":"Point","coordinates":[-82.41094613224273,29.650384430262054]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6062","street":"I-75 S OF ARCHER","block":"0","the_geom":{"type":"Point","coordinates":[-82.38090985397972,29.6107243044301]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6063","street":"I-75 S OF WILLISTON","block":"0","the_geom":{"type":"Point","coordinates":[-82.36985738006064,29.598182751402863]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6068","street":"NW 22ND ST","block":"7400","the_geom":{"type":"Point","coordinates":[-82.35405478605522,29.72337268282286]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6069","street":"NW 22ND ST","block":"6500","the_geom":{"type":"Point","coordinates":[-82.35346502050307,29.715936771187724]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6070","street":"NW 34TH ST","block":"6200","the_geom":{"type":"Point","coordinates":[-82.35384828503898,29.711237765070965]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6071","street":"NW 34TH ST","block":"3900","the_geom":{"type":"Point","coordinates":[-82.37233047054049,29.689691061164975]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6072","street":"NW 34TH ST","block":"3600","the_geom":{"type":"Point","coordinates":[-82.37234077438751,29.686518445813636]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6073","street":"NW 34TH ST","block":"1500","the_geom":{"type":"Point","coordinates":[-82.37239497579932,29.66611225209251]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6074","street":"NW 34TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.37239949617246,29.6530171140599]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6075","street":"SW 34TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.37238880945102,29.65163024289777]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6076","street":"SW 34TH ST","block":"1600","the_geom":{"type":"Point","coordinates":[-82.37252558231033,29.636867088039764]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6077","street":"SW 34TH ST","block":"4900","the_geom":{"type":"Point","coordinates":[-82.37115890955424,29.605145961788082]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6078","street":"US441 N OF 34TH ST","block":"6500","the_geom":{"type":"Point","coordinates":[-82.35732401953587,29.71481129664985]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6080","street":"US441 S OF 34TH ST","block":"5800","the_geom":{"type":"Point","coordinates":[-82.35011226358633,29.708786022591497]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6081","street":"US441","block":"5000","the_geom":{"type":"Point","coordinates":[-82.34024694590411,29.700267573974724]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6082","street":"NW 13TH ST","block":"4500","the_geom":{"type":"Point","coordinates":[-82.33902816232018,29.69616083853196]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6083","street":"NW 13TH ST","block":"3600","the_geom":{"type":"Point","coordinates":[-82.3390385948751,29.685777909963882]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6084","street":"NW 13TH ST","block":"2300","the_geom":{"type":"Point","coordinates":[-82.33913899721618,29.674515090546116]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6085","street":"NW 13TH ST","block":"1700","the_geom":{"type":"Point","coordinates":[-82.33915959941977,29.667784134251303]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6086","street":"NW 13TH ST","block":"700","the_geom":{"type":"Point","coordinates":[-82.33919288451112,29.657542824662308]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6087","street":"NW 13TH ST","block":"500","the_geom":{"type":"Point","coordinates":[-82.33921411694837,29.655970808101227]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6088","street":"SW 13TH ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.33932477882223,29.650956378785857]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6089","street":"SW 13TH ST","block":"800","the_geom":{"type":"Point","coordinates":[-82.33932838485109,29.644213738284183]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6090","street":"SW 13TH ST","block":"1200","the_geom":{"type":"Point","coordinates":[-82.33933087896888,29.63962572572318]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6091","street":"SW 13TH ST","block":"1700","the_geom":{"type":"Point","coordinates":[-82.33934851528879,29.635338882149764]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6092","street":"SW 13TH ST","block":"3600","the_geom":{"type":"Point","coordinates":[-82.34009813138772,29.61947419621579]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6093","street":"US441 WILLISTON RAMP","block":"0","the_geom":{"type":"Point","coordinates":[-82.34015807709346,29.614104349339538]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6094","street":"US441 S OF WILLISTON","block":"4300","the_geom":{"type":"Point","coordinates":[-82.34120492352628,29.612177267584602]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6095","street":"US441 S OF ROCKY PT","block":"6300","the_geom":{"type":"Point","coordinates":[-82.33906932545622,29.594150605052413]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6096","street":"NW 6TH ST","block":"4600","the_geom":{"type":"Point","coordinates":[-82.33781258943307,29.698309932364694]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6097","street":"NW 6TH ST","block":"3800","the_geom":{"type":"Point","coordinates":[-82.33080757736073,29.688079099301632]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6098","street":"NW 6TH ST","block":"2300","the_geom":{"type":"Point","coordinates":[-82.33078399341538,29.674396608134014]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6100","street":"NW 6TH ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.33091287525906,29.66084570131342]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6104","street":"N MAIN ST","block":"700","the_geom":{"type":"Point","coordinates":[-82.32502012446069,29.658606356733475]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6105","street":"N MAIN ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.32501557362005,29.652374789658086]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6106","street":"S MAIN ST","block":"100","the_geom":{"type":"Point","coordinates":[-82.32497858202768,29.650709359892055]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6107","street":"S MAIN ST","block":"200","the_geom":{"type":"Point","coordinates":[-82.32499810730356,29.650123337545843]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6108","street":"S MAIN ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.32542827933004,29.643240190907285]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6109","street":"S MAIN ST","block":"1600","the_geom":{"type":"Point","coordinates":[-82.32772049661502,29.63520115857615]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6110","street":"SW WILLISTON RD","block":"1200","the_geom":{"type":"Point","coordinates":[-82.33963911737953,29.614933211653092]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6111","street":"SW WILLISTON RD","block":"1600","the_geom":{"type":"Point","coordinates":[-82.34411763204666,29.61460652400873]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6112","street":"SW WILLISTON RD","block":"2900","the_geom":{"type":"Point","coordinates":[-82.36600850850618,29.607327200127436]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6114","street":"NE WALDO RD","block":"5500","the_geom":{"type":"Point","coordinates":[-82.27397693496854,29.707503923959155]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6115","street":"NE WALDO RD","block":"3900","the_geom":{"type":"Point","coordinates":[-82.28844934635893,29.686168935293498]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6116","street":"NE WALDO RD","block":"2400","the_geom":{"type":"Point","coordinates":[-82.29604958276462,29.674973140102647]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6118","street":"NE WALDO RD","block":"2100","the_geom":{"type":"Point","coordinates":[-82.29915820871501,29.67037496881867]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6119","street":"NE WALDO RD","block":"1000","the_geom":{"type":"Point","coordinates":[-82.30498101656589,29.661768366053106]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6120","street":"NE WALDO RD","block":"100","the_geom":{"type":"Point","coordinates":[-82.31056312324172,29.653313027154717]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6121","street":"SE WILLISTON RD","block":"100","the_geom":{"type":"Point","coordinates":[-82.31148001296093,29.650617776051888]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6122","street":"SE WILLISTON RD","block":"400","the_geom":{"type":"Point","coordinates":[-82.3115312997584,29.647295631503116]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6123","street":"SE WILLISTON RD","block":"1800","the_geom":{"type":"Point","coordinates":[-82.31822053078557,29.63461934303204]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6124","street":"SE WILLISTON RD","block":"2600","the_geom":{"type":"Point","coordinates":[-82.32271404503473,29.629017065659287]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6130","street":"SE HAWTHORNE RD","block":"5600","the_geom":{"type":"Point","coordinates":[-82.25824734466028,29.624858006373053]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6132","street":"NW 39TH AV","block":"9100","the_geom":{"type":"Point","coordinates":[-82.44060409926884,29.688911853464283]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6133","street":"SW 2ND AV","block":"3400","the_geom":{"type":"Point","coordinates":[-82.37469437824454,29.650584116750597]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6134","street":"SW 34TH ST","block":"2900","the_geom":{"type":"Point","coordinates":[-82.37262476342475,29.623220215334413]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6135","street":"SW 34TH ST","block":"2000","the_geom":{"type":"Point","coordinates":[-82.37255255462831,29.633498217322938]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6136","street":"SW 34TH ST","block":"1000","the_geom":{"type":"Point","coordinates":[-82.37248141358275,29.643185082274787]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6137","street":"W NEWBERRY RD","block":"4500","the_geom":{"type":"Point","coordinates":[-82.39199937179232,29.65641960341633]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6138","street":"W NEWBERRY RD","block":"6200","the_geom":{"type":"Point","coordinates":[-82.40980904879986,29.659616917693196]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6139","street":"NW 39TH AV","block":"8200","the_geom":{"type":"Point","coordinates":[-82.42920031761307,29.688824333214566]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6140","street":"NW 34TH ST","block":"4600","the_geom":{"type":"Point","coordinates":[-82.37225913006817,29.697053955598413]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6141","street":"NW 39TH AV","block":"3300","the_geom":{"type":"Point","coordinates":[-82.37116769590561,29.688631447563534]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6142","street":"NW 34TH ST","block":"2200","the_geom":{"type":"Point","coordinates":[-82.37233234231036,29.67344965552711]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6144","street":"NE 39TH AV","block":"1400","the_geom":{"type":"Point","coordinates":[-82.30650114412612,29.688375063835636]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6145","street":"E UNIVERSITY AV","block":"1400","the_geom":{"type":"Point","coordinates":[-82.30653211184848,29.651946771567385]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6146","street":"SE HAWTHORNE RD","block":"1400","the_geom":{"type":"Point","coordinates":[-82.30644380788308,29.651574371411243]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6147","street":"NW 6TH ST","block":"1200","the_geom":{"type":"Point","coordinates":[-82.33089771173641,29.66325688808389]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6148","street":"NW 6TH ST","block":"1700","the_geom":{"type":"Point","coordinates":[-82.33086484268479,29.66764331903222]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6149","street":"W UNIVERSITY AV","block":"800","the_geom":{"type":"Point","coordinates":[-82.33360417031506,29.652065323934067]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6150","street":"I-75 NB OFF RAMP NEW","block":"0","the_geom":{"type":"Point","coordinates":[-82.41754748828498,29.658759457316005]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6151","street":"I-75 SB OFF RAMP NEW","block":"0","the_geom":{"type":"Point","coordinates":[-82.4194923793341,29.658123452608457]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6152","street":"W NEWBERRY RD","block":"6800","the_geom":{"type":"Point","coordinates":[-82.4154794614538,29.659636991545984]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6153","street":"W NEWBERRY RD","block":"7300","the_geom":{"type":"Point","coordinates":[-82.42143194966263,29.659672974368]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6154","street":"NW 13TH ST","block":"1300","the_geom":{"type":"Point","coordinates":[-82.33916968676706,29.664568217653073]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6155","street":"NW 22ND ST","block":"6300","the_geom":{"type":"Point","coordinates":[-82.35340916305539,29.71322483610534]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6157","street":"SW ARCHER RD","block":"2000","the_geom":{"type":"Point","coordinates":[-82.3529837102509,29.635769458356528]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6158","street":"I-75 NB ON RAMP NEWB","block":"0","the_geom":{"type":"Point","coordinates":[-82.41819510701234,29.66079308846376]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6159","street":"I-75 SB ON RAMP NEWB","block":"0","the_geom":{"type":"Point","coordinates":[-82.41962472013682,29.658164467729218]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6160","street":"I-75 SB OFF RAMP ARC","block":"0","the_geom":{"type":"Point","coordinates":[-82.38840578681864,29.619831809745296]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6161","street":"I-75 NB ON RAMP ARCH","block":"0","the_geom":{"type":"Point","coordinates":[-82.38622061125614,29.618872283051164]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6162","street":"I-75 SB ON RAMP ARCH","block":"0","the_geom":{"type":"Point","coordinates":[-82.38595154490618,29.615778368999795]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6163","street":"I-75 NB OFF RAMP ARC","block":"0","the_geom":{"type":"Point","coordinates":[-82.38410227369336,29.615155862988235]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6164","street":"I-75 SB OFF RAMP WIL","block":"0","the_geom":{"type":"Point","coordinates":[-82.37514209020333,29.602527276659398]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6165","street":"I-75 SB ON RAMP WILL","block":"0","the_geom":{"type":"Point","coordinates":[-82.37478133698124,29.602569070273994]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6166","street":"I-75 NB ON RAMP WILL","block":"0","the_geom":{"type":"Point","coordinates":[-82.37350452765045,29.603760344327863]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6167","street":"I-75 NB OFF RAMP WIL","block":"0","the_geom":{"type":"Point","coordinates":[-82.37275109688035,29.60332414497827]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"6168","street":"NE 55TH BLVD","block":"3900","the_geom":{"type":"Point","coordinates":[-82.22679389544476,29.685966748876393]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7001","street":"SW 41ST BV","block":"4100","the_geom":{"type":"Point","coordinates":[-82.38535779048725,29.614765916386695]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7002","street":"SE 43RD ST","block":"200","the_geom":{"type":"Point","coordinates":[-82.2724473434978,29.64956006698434]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7003","street":"SE 27TH ST","block":"1500","the_geom":{"type":"Point","coordinates":[-82.28923585912109,29.63638218100087]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7004","street":"SE 35TH ST","block":"1600","the_geom":{"type":"Point","coordinates":[-82.28075927263062,29.636153406704107]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7006","street":"SW 40TH BV","block":"3700","the_geom":{"type":"Point","coordinates":[-82.38408041022772,29.61961610119696]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7007","street":"NW 23RD BV","block":"2500","the_geom":{"type":"Point","coordinates":[-82.34846456460077,29.67711349092882]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7008","street":"NW 23RD AV","block":"5600","the_geom":{"type":"Point","coordinates":[-82.40325207753567,29.674129280359494]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7009","street":"NW 43RD ST","block":"2000","the_geom":{"type":"Point","coordinates":[-82.38900774694862,29.671686652649942]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7010","street":"NW 31ST BV","block":"3100","the_geom":{"type":"Point","coordinates":[-82.37036604294664,29.682504713065907]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7011","street":"SW ROCKY POINT RD","block":"5400","the_geom":{"type":"Point","coordinates":[-82.36977810335783,29.60225900051375]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7012","street":"SW OLD ARCHER RD","block":"2600","the_geom":{"type":"Point","coordinates":[-82.3626402621394,29.631397918931725]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7013","street":"SW OLD ARCHER RD","block":"2500","the_geom":{"type":"Point","coordinates":[-82.36039120203843,29.632541005832955]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7015","street":"NE 27TH AV","block":"6600","the_geom":{"type":"Point","coordinates":[-82.24739933565118,29.67717867770956]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7016","street":"E UNIVERSITY AV","block":"7300","the_geom":{"type":"Point","coordinates":[-82.24042291569243,29.651862305771434]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7019","street":"SW 20TH AV","block":"3400","the_geom":{"type":"Point","coordinates":[-82.3740614771243,29.63415260256866]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7020","street":"SW 75TH ST","block":"5800","the_geom":{"type":"Point","coordinates":[-82.42166584159489,29.600904159484486]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7021","street":"SW 24TH AV","block":"7200","the_geom":{"type":"Point","coordinates":[-82.41876579681042,29.630684250463027]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7022","street":"SW 24TH AV","block":"7700","the_geom":{"type":"Point","coordinates":[-82.42546107066164,29.630503051153106]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7023","street":"SW 8TH AV","block":"7600","the_geom":{"type":"Point","coordinates":[-82.42412421673461,29.64509213278473]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7024","street":"NW 75TH ST","block":"500","the_geom":{"type":"Point","coordinates":[-82.42238229851056,29.657160250884573]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7025","street":"NW 91ST ST","block":"500","the_geom":{"type":"Point","coordinates":[-82.438925713117,29.657438361081915]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7026","street":"NW 98TH ST","block":"900","the_geom":{"type":"Point","coordinates":[-82.44661249361765,29.660405224064053]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7027","street":"NW 23RD AV","block":"9700","the_geom":{"type":"Point","coordinates":[-82.44556931476849,29.674374435516103]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7028","street":"NW 98TH ST","block":"3700","the_geom":{"type":"Point","coordinates":[-82.4521652075943,29.68794312405236]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7029","street":"NW 83RD ST","block":"3800","the_geom":{"type":"Point","coordinates":[-82.43025202929765,29.686527995541084]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7030","street":"NW 83RD ST","block":"2500","the_geom":{"type":"Point","coordinates":[-82.43028453693728,29.67707457420177]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7032","street":"NW 23RD AV","block":"4500","the_geom":{"type":"Point","coordinates":[-82.39177815331263,29.67414150429334]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7033","street":"NW 51ST ST","block":"3500","the_geom":{"type":"Point","coordinates":[-82.39736059724832,29.686171701588286]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7035","street":"NE 53RD AV","block":"1400","the_geom":{"type":"Point","coordinates":[-82.30902652339095,29.70304125758074]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7036","street":"NE 53RD AV","block":"3700","the_geom":{"type":"Point","coordinates":[-82.27949084360644,29.70302821884516]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7037","street":"NE 38TH ST","block":"5800","the_geom":{"type":"Point","coordinates":[-82.27701694741103,29.723307981821446]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7042","street":"SW 75TH ST","block":"2000","the_geom":{"type":"Point","coordinates":[-82.42242377759322,29.63328857864631]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7043","street":"SW 75TH ST","block":"2600","the_geom":{"type":"Point","coordinates":[-82.42245866594664,29.627627399625975]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7044","street":"SW 20TH AV","block":"4800","the_geom":{"type":"Point","coordinates":[-82.39570910116595,29.639724104655276]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7045","street":"NW 43RD ST","block":"4000","the_geom":{"type":"Point","coordinates":[-82.3888741493684,29.69087897586592]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7046","street":"NW 43RD ST","block":"3600","the_geom":{"type":"Point","coordinates":[-82.38893380588428,29.682427761343927]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7047","street":"N MAIN ST","block":"2300","the_geom":{"type":"Point","coordinates":[-82.31936949779812,29.680314770325907]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7049","street":"NW 53RD AV","block":"1800","the_geom":{"type":"Point","coordinates":[-82.34705537137566,29.703273355447084]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7050","street":"NW 34TH ST","block":"3000","the_geom":{"type":"Point","coordinates":[-82.36842825493545,29.703343152742633]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7051","street":"NW MILLHOPPER RD","block":"4600","the_geom":{"type":"Point","coordinates":[-82.39304149266655,29.7032651287118]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7052","street":"NW 39TH AV","block":"1000","the_geom":{"type":"Point","coordinates":[-82.45341524783662,29.68900383672485]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7053","street":"SW 63RD BV","block":"5300","the_geom":{"type":"Point","coordinates":[-82.40814554398463,29.603954799192717]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7054","street":"SW 42ND ST","block":"3300","the_geom":{"type":"Point","coordinates":[-82.38675408184915,29.623607153528223]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7055","street":"SW 43RD ST","block":"2000","the_geom":{"type":"Point","coordinates":[-82.38929604239158,29.63487801618719]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7056","street":"SW 91ST ST","block":"6100","the_geom":{"type":"Point","coordinates":[-82.4392061421569,29.59085376803503]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7057","street":"SW 46TH BV","block":"7500","the_geom":{"type":"Point","coordinates":[-82.42357503581967,29.61024934908181]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7059","street":"NW FORT CLARKE BV","block":"900","the_geom":{"type":"Point","coordinates":[-82.43358814212937,29.661311291538357]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7060","street":"NW FORT CLARKE BV","block":"2000","the_geom":{"type":"Point","coordinates":[-82.43918217577013,29.673003821133]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7061","street":"NW 43RD ST","block":"500","the_geom":{"type":"Point","coordinates":[-82.38977528767514,29.65701134270115]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7062","street":"NW 43RD ST","block":"9300","the_geom":{"type":"Point","coordinates":[-82.38872906038361,29.741931138198073]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7063","street":"NW 43RD ST","block":"7400","the_geom":{"type":"Point","coordinates":[-82.38873012731074,29.723164779035596]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7064","street":"NW 43RD ST","block":"5800","the_geom":{"type":"Point","coordinates":[-82.38886752685895,29.708628097429983]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7065","street":"NE 77TH AV","block":"4200","the_geom":{"type":"Point","coordinates":[-82.27326802197015,29.724731837272238]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7066","street":"NW 23RD AV","block":"8000","the_geom":{"type":"Point","coordinates":[-82.42811171823399,29.67429783068221]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7067","street":"NW 23RD AV","block":"8900","the_geom":{"type":"Point","coordinates":[-82.43761359266098,29.674325735508127]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7068","street":"NW 75TH ST","block":"0","the_geom":{"type":"Point","coordinates":[-82.42237897780244,29.653597829327694]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7069","street":"SW 75TH ST","block":"600","the_geom":{"type":"Point","coordinates":[-82.42240067543418,29.646662891961782]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7070","street":"SW 91ST ST","block":"2200","the_geom":{"type":"Point","coordinates":[-82.43913405035393,29.632571046660033]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7071","street":"SW 24TH AV","block":"9200","the_geom":{"type":"Point","coordinates":[-82.44126383378865,29.63054875717299]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7072","street":"SW 75TH ST","block":"6000","the_geom":{"type":"Point","coordinates":[-82.42310759200657,29.59650656404027]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7073","street":"SW 41ST BV","block":"5500","the_geom":{"type":"Point","coordinates":[-82.37667165537367,29.601693305060525]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7074","street":"SW 42ND ST","block":"3300","the_geom":{"type":"Point","coordinates":[-82.38675925436789,29.622305094806766]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7075","street":"SW 24TH AV","block":"3500","the_geom":{"type":"Point","coordinates":[-82.37486654598136,29.63030794935858]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7076","street":"SE 43RD ST","block":"1500","the_geom":{"type":"Point","coordinates":[-82.27244075397479,29.63731370022328]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}
+,{"station":"7077","street":"SE LAKESHORE DR","block":"5600","the_geom":{"type":"Point","coordinates":[-82.25777507476627,29.627775447403327]},"adt_2014":"0","adt_2015":"0","adt_2016":"0"}]

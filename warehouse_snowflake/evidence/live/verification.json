@@ -1,0 +1,25 @@
+{
+  "export_rows": 3695,
+  "exact_feature_hashes": 834,
+  "exact_observations": 1760,
+  "exact_h3_points": 463,
+  "snowflake_candidates": 638,
+  "local_candidates": 638,
+  "boundary_differences": [],
+  "max_distance_difference_m": 0.31414033299999744,
+  "distance_tolerance_m": 1.0,
+  "duplicate_stage_copy_reconciled": true,
+  "metrics": {
+    "features": 834,
+    "observations": 1760,
+    "observed": 435,
+    "unavailable": 1325,
+    "feature_conflicts": 0,
+    "observation_conflicts": 0,
+    "h3_mismatch": 0,
+    "feature_landing": 1668,
+    "obs_landing": 3520,
+    "candidates": 638
+  },
+  "scope": "public FDOT and Gainesville source records, not original canonical system; H3 and exact candidate IDs plus toleranced distance comparison; no Cortex/LLM calls"
+}

@@ -52,6 +52,10 @@ def test_atomic_publish_and_crash_recovery():
     cur.execute("SELECT data FROM live_source_records")
     assert len(cur.fetchall()) == 1
     
+    # Persist the staging operations before beginning a separate publish transaction.
+    # sqlite3 opens an implicit write transaction by default.
+    conn.commit()
+
     # 5. Atomic Publish Transaction
     try:
         conn.execute("BEGIN TRANSACTION")
@@ -61,7 +65,8 @@ def test_atomic_publish_and_crash_recovery():
         cur.execute("UPDATE datasets SET status = 'PUBLISHED' WHERE id = 'v3'")
         conn.execute("COMMIT")
     except Exception:
-        conn.execute("ROLLBACK")
+        conn.rollback()
+        raise
         
     # Verify new live view
     cur.execute("SELECT data FROM live_source_records")
