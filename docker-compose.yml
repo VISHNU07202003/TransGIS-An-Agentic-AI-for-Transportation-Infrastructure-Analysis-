@@ -20,8 +20,10 @@ services:
 
   backend:
     build:
-      context: ./backend
-      dockerfile: Dockerfile
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        INSTALL_SNOWFLAKE: ${INSTALL_SNOWFLAKE:-false}
     container_name: transgis-backend
     restart: unless-stopped
     environment:
@@ -30,6 +32,16 @@ services:
       - NAVIGATOR_BASE_URL=${NAVIGATOR_BASE_URL:-https://api.ai.it.ufl.edu/v1}
       - NAVIGATOR_MODEL=${NAVIGATOR_MODEL:-gpt-oss-20b}
       - LOG_LEVEL=INFO
+      - STATE_DATABASE_URL=${STATE_DATABASE_URL:-sqlite:////state/transgis_state.db}
+      - AUTH_MODE=${AUTH_MODE:-disabled}
+      - AUTH_TOKENS_JSON=${AUTH_TOKENS_JSON:-[]}
+      - SNOWFLAKE_SNAPSHOT_ENABLED=${SNOWFLAKE_SNAPSHOT_ENABLED:-false}
+      - SNOWFLAKE_SNAPSHOT_PROFILE=${SNOWFLAKE_SNAPSHOT_PROFILE:-}
+      - SNOWFLAKE_SNAPSHOT_PER_MINUTE=${SNOWFLAKE_SNAPSHOT_PER_MINUTE:-2}
+      - SNOWFLAKE_SNAPSHOT_PER_DAY=${SNOWFLAKE_SNAPSHOT_PER_DAY:-20}
+      - SNOWFLAKE_SNAPSHOT_STATEMENT_TIMEOUT=${SNOWFLAKE_SNAPSHOT_STATEMENT_TIMEOUT:-30}
+    volumes:
+      - backend_state:/state
     ports:
       - "8000:8000"
     depends_on:
@@ -49,4 +61,5 @@ services:
 
 volumes:
   postgres_data:
+  backend_state:
 

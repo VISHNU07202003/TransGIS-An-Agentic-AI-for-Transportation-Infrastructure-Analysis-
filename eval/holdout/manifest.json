@@ -1,0 +1,11 @@
+{
+  "snapshot_id": "e386b69be5a68d3be110",
+  "baseline_commit": "a6851d449a2aae4d9d9efbddfcd0560fb23573e9",
+  "source_manifest_sha256": "bf8301ec1a0dfd7769ca5a8b8bd9264266682539472ac4920b50e8b78e7e4843",
+  "prior_gold_sha256": "a590611108665d404b0642f219c91d056f60aa500f1c3dfa32f210c1c2ba2c8b",
+  "gold_sha256": "1911ea0fd252db9896b05fb4d3dc3dc4a429ab080cdc65de09ab7701f0615b2a",
+  "prompt_sha256": "45bb34ab22dd801dbdf634759ae114f580d4a23948f60f394b4d9002081f333f",
+  "question_count": 24,
+  "split": "new primary feature IDs and named blocks, not independent source/time distribution",
+  "freeze_rule": "No prompt/threshold/model tuning based on this benchmark."
+}

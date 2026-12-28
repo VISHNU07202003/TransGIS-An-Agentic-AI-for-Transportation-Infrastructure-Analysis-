@@ -32,6 +32,12 @@ class Settings(BaseSettings):
     background_workers_enabled: bool = True
     schema_monitor_enabled: bool = True
     spatial_database_enabled: bool = False
+    # Explicit, authenticated opt-in. These values are server-side only.
+    snowflake_snapshot_enabled: bool = False
+    snowflake_snapshot_profile: str = ""
+    snowflake_snapshot_per_minute: int = Field(default=2, ge=1, le=10)
+    snowflake_snapshot_per_day: int = Field(default=20, ge=1, le=100)
+    snowflake_snapshot_statement_timeout: int = Field(default=30, ge=5, le=60)
     default_intersection_radius_m: float = Field(default=250, ge=25, le=2000)
     default_traffic_site_radius_m: float = Field(default=500, ge=25, le=5000)
 

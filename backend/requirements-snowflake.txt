@@ -1,0 +1,3 @@
+# Optional, separately installed only for credit-bearing snapshot provider.
+# Connector 3.x retains network_timeout/socket_timeout compatibility.
+snowflake-connector-python>=3.12,<4

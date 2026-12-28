@@ -540,3 +540,13 @@ $$\text{Data correctness} > \text{Provenance} > \text{Deterministic GIS behavior
 
 A visually impressive prototype that invents traffic data is a failed project.  
 A simple prototype that correctly finds, validates, cites, and explains authoritative transportation data—or correctly reports that no data exists—is a successful project.
+
+
+## Phase 3 handover: opt-in Snowflake app + frozen holdout
+
+See `version_update_transgis_phase3.md`, `backend/SNOWFLAKE_SNAPSHOT.md`
+and `eval/holdout/README.md`. Preserve existing GIS default, pinned inputs,
+V1/V2 exports, and the frozen holdout manifest. A new connector-profile live
+app smoke requires securely configured analyst credentials; do not claim
+that the actual application connector was tested merely because worksheet
+inference passed.
