@@ -124,12 +124,19 @@ def parse_intent(question: str) -> QueryIntent:
 
 def connect_profile(profile: str, timeout: int):
     import snowflake.connector  # optional dependency; default legacy path never imports it
-    return snowflake.connector.connect(
+    conn = snowflake.connector.connect(
         connection_name=profile, paramstyle="pyformat", login_timeout=10,
         network_timeout=timeout, socket_timeout=timeout,
         session_parameters={"STATEMENT_TIMEOUT_IN_SECONDS": timeout,
                             "QUERY_TAG": "transgis-snapshot-app"},
     )
+    try:
+        with conn.cursor() as cur:
+            cur.execute("USE SECONDARY ROLES NONE")
+    except Exception:
+        conn.close()
+        raise
+    return conn
 
 def execute_snapshot(question: str, intent: QueryIntent, profile: str, timeout: int):
     from warehouse_snowflake.cortex.ask_live import ask, SID

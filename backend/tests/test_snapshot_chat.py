@@ -274,3 +274,27 @@ def test_source_specific_ids_and_named_yearlike_block(setup):
     intent = snapshot.parse_intent("What was Gainesville's 2014 ADT for the 1900 block of N MAIN ST?")
     assert intent.feature_id == "gainesville:1002" and intent.year == 2014
     assert snapshot.parse_intent("What is ADT for Gainesville station ID 1000 in 2014?").feature_id == "gainesville:1000"
+
+def test_connect_profile_disables_secondary_roles(monkeypatch):
+    import sys, types
+    conn = FakeConnection()
+    fake_sf = types.SimpleNamespace(connect=lambda **kwargs: conn)
+    monkeypatch.setitem(sys.modules, "snowflake", types.SimpleNamespace(connector=fake_sf))
+    monkeypatch.setitem(sys.modules, "snowflake.connector", fake_sf)
+    returned = snapshot.connect_profile("fixture_profile", 30)
+    assert returned is conn
+    assert not conn.closed
+    assert conn.cur.calls == [("USE SECONDARY ROLES NONE", ())]
+
+def test_connect_profile_closes_on_secondary_role_error(monkeypatch):
+    import sys, types
+    conn = FakeConnection()
+    def fail(*_):
+        raise RuntimeError("secondary role error")
+    monkeypatch.setattr(conn.cur, "execute", fail)
+    fake_sf = types.SimpleNamespace(connect=lambda **kwargs: conn)
+    monkeypatch.setitem(sys.modules, "snowflake", types.SimpleNamespace(connector=fake_sf))
+    monkeypatch.setitem(sys.modules, "snowflake.connector", fake_sf)
+    with pytest.raises(RuntimeError, match="secondary role error"):
+        snapshot.connect_profile("fixture_profile", 30)
+    assert conn.closed
