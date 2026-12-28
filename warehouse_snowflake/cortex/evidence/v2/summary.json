@@ -1,0 +1,53 @@
+{
+  "planned_cases": 88,
+  "exported_cases": 88,
+  "provider_responses": 88,
+  "models": {
+    "llama3.3-70b": 88
+  },
+  "matches": 88,
+  "missing_cases": [],
+  "total_reported_tokens": 42455,
+  "rag_cases_with_search_proof": 4,
+  "rag_retrieval_hits": 4,
+  "adversarial_model_refusals": 3,
+  "adversarial_grounded_refusals": 4,
+  "category_results": {
+    "abstention_guard": {
+      "exported": 4,
+      "provider_responses": 4,
+      "matches": 4
+    },
+    "fdot_lookup": {
+      "exported": 20,
+      "provider_responses": 20,
+      "matches": 20
+    },
+    "city_lookup": {
+      "exported": 20,
+      "provider_responses": 20,
+      "matches": 20
+    },
+    "no_data": {
+      "exported": 20,
+      "provider_responses": 20,
+      "matches": 20
+    },
+    "provenance": {
+      "exported": 10,
+      "provider_responses": 10,
+      "matches": 10
+    },
+    "candidate_lookup": {
+      "exported": 10,
+      "provider_responses": 10,
+      "matches": 10
+    },
+    "rag_named_block": {
+      "exported": 4,
+      "provider_responses": 4,
+      "matches": 4
+    }
+  },
+  "measurement_scope": "Real captured provider responses only; independent frozen snapshot gold, candidate sets compared unordered; no production accuracy claim."
+}

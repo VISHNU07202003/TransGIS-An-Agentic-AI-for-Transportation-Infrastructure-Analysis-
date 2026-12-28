@@ -259,3 +259,6 @@ This project is licensed under the [MIT License](LICENSE).
 
 > **Disclaimer**: This software is an academic graduate research prototype developed for educational and research evaluation. It is not intended for live real-time traffic signal control, safety-critical dispatch, or autonomous vehicle navigation.
 
+
+### TransGIS Snowflake Cortex + SnowPro Core phase
+The independent public-source pilot now includes a [grounded Cortex router](warehouse_snowflake/cortex/README.md) and [hands-on SnowPro labs](warehouse_snowflake/labs/README.md). Two real 88-case Llama 3.3 70B executions are retained: baseline 15/88, revised prompt 88/88 on the same bounded benchmark (not a held-out or production accuracy claim). Four actual Cortex Search queries provide retrieval evidence; authoritative values and provenance come from static, validated SQL, never generated SQL. Live RBAC, Time Travel/zero-copy clones, one-shot Streams/Tasks and query-history/warehouse metering were verified; per-query credit attribution remained pending at capture. Search indexing/serving and compute were suspended. This is a separate pilot/CLI, not live integration of the original agent, or a real 720-run A/B/C study.

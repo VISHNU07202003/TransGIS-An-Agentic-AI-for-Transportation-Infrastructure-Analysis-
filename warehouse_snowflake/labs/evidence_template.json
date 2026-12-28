@@ -1,0 +1,47 @@
+{
+  "status": "NOT_EXECUTED",
+  "executed_at_utc": null,
+  "warehouse": "TG_DEMO_WH",
+  "time_travel": {
+    "delete_query_id": null,
+    "after_delete_rows": null,
+    "clone_rows": null,
+    "before_delete_rows": null,
+    "restored_rows": null,
+    "passed": null
+  },
+  "rbac": {
+    "reader_role": "TG_SNOWPRO_READER_LAB_V1",
+    "secondary_roles": null,
+    "grants_export": null,
+    "secure_view_rows": null,
+    "base_table_denial_observed": null,
+    "denial_query_id": null,
+    "role_removed": null,
+    "passed": null
+  },
+  "cdc": {
+    "stream_rows_before": null,
+    "task_query_id": null,
+    "task_state": null,
+    "audit_rows": null,
+    "distinct_events": null,
+    "stream_rows_after": null,
+    "task_suspended": null,
+    "task_removed": null,
+    "passed": null
+  },
+  "cost": {
+    "uncached_query_id": null,
+    "cache_enabled_query_id": null,
+    "query_history_export": null,
+    "query_attribution_export": null,
+    "query_attribution_status": "NOT_EXECUTED",
+    "warehouse_metering_export": null,
+    "warehouse_metering_status": "NOT_EXECUTED"
+  },
+  "shutdown": {
+    "warehouse_state": null,
+    "observed_at_utc": null
+  }
+}
