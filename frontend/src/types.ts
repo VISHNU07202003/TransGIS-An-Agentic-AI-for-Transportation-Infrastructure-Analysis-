@@ -39,7 +39,41 @@ export interface MapFeature {
   properties: Record<string, unknown>;
 }
 
+export type ChatProvider = 'legacy' | 'snowflake_snapshot';
+export interface SnapshotCandidate {
+  segment_id: string;
+  distance_m: number;
+  source_url: string;
+}
+export interface SnapshotEvidence {
+  snapshot_id: string;
+  status: 'OBSERVED' | 'CANDIDATE_ONLY' | 'UNAVAILABLE';
+  operation?: 'observation' | 'provenance' | 'candidates' | null;
+  feature_id?: string | null;
+  source_url?: string | null;
+  payload_sha256?: string | null;
+  metric?: 'ADT' | 'AADT' | null;
+  year?: number | null;
+  value?: number | null;
+  unit?: string | null;
+  source_field?: string | null;
+  retrieved_at_utc?: string | null;
+  candidates: SnapshotCandidate[];
+  guard_status: string;
+}
+export interface ChatProviders {
+  default: 'legacy';
+  snowflake_snapshot: {
+    enabled: boolean;
+    auth_required: boolean;
+    snapshot_id: string;
+    max_question_length: number;
+    limitations: string[];
+  };
+}
+
 export interface ChatRequest {
+  provider?: ChatProvider;
   message: string;
   location?: MapLocation;
   selected_intersection_id?: number;
@@ -47,6 +81,9 @@ export interface ChatRequest {
 }
 
 export interface ChatResponse {
+  provider?: ChatProvider;
+  snapshot?: SnapshotEvidence | null;
+  limitations?: string[];
   status: 'answer' | 'needs_clarification' | 'no_data' | 'error';
   message: string;
   result?: TrafficResult;

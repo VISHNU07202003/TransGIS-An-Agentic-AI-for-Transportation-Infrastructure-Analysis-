@@ -38,6 +38,7 @@ class TrafficResult(BaseModel):
     message: Optional[str] = None
 
 class ChatRequest(BaseModel):
+    provider: Literal["legacy", "snowflake_snapshot"] = "legacy"
     message: str = Field(min_length=1, max_length=4000)
     location: MapLocation | None = None
     selected_intersection_id: int | None = Field(default=None, gt=0)
@@ -47,6 +48,27 @@ class MapFeature(BaseModel):
     type: str = "Feature"
     geometry: dict
     properties: dict
+
+class SnapshotCandidate(BaseModel):
+    segment_id: str
+    distance_m: float
+    source_url: str
+
+class SnapshotEvidence(BaseModel):
+    snapshot_id: str
+    status: Literal["OBSERVED", "CANDIDATE_ONLY", "UNAVAILABLE"]
+    operation: Literal["observation", "provenance", "candidates"] | None = None
+    feature_id: str | None = None
+    source_url: str | None = None
+    payload_sha256: str | None = None
+    metric: Literal["ADT", "AADT"] | None = None
+    year: int | None = None
+    value: float | None = None
+    unit: str | None = None
+    source_field: str | None = None
+    retrieved_at_utc: dt_datetime | None = None
+    candidates: list[SnapshotCandidate] = Field(default_factory=list)
+    guard_status: str
 
 class ChatResponse(BaseModel):
     status: Literal["answer", "needs_clarification", "no_data", "error"]
@@ -59,6 +81,8 @@ class ChatResponse(BaseModel):
     limitations: list[str] = Field(default_factory=list)
     coverage: dict = Field(default_factory=dict)
     request_id: str | None = None
+    provider: Literal["legacy", "snowflake_snapshot"] = "legacy"
+    snapshot: SnapshotEvidence | None = None
 
 class GeocodeResult(BaseModel):
     latitude: float

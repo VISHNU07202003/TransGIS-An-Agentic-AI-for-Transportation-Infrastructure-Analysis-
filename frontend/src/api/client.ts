@@ -1,6 +1,10 @@
-import type { ChatRequest, ChatResponse, GeocodeResult, HealthStatus, PlaceResult } from '../types';
+import type { ChatRequest, ChatResponse, ChatProviders, GeocodeResult, HealthStatus, PlaceResult } from '../types';
 
 const API_BASE = import.meta.env.VITE_API_BASE_URL || '';
+
+export class ApiError extends Error {
+  constructor(readonly status: number, detail: string) { super(`API error ${status}: ${detail}`); }
+}
 
 async function request<T>(url: string, options?: RequestInit): Promise<T> {
   const response = await fetch(`${API_BASE}${url}`, {
@@ -8,8 +12,7 @@ async function request<T>(url: string, options?: RequestInit): Promise<T> {
     ...options,
   });
   if (!response.ok) {
-    const error = await response.text();
-    throw new Error(`API error ${response.status}: ${error}`);
+    throw new ApiError(response.status, await response.text());
   }
   return response.json();
 }
@@ -22,9 +25,12 @@ export const api = {
     request<PlaceResult>(`/api/places/reverse?lat=${lat}&lon=${lon}`, { signal }),
   health: () => request<HealthStatus>('/health'),
 
-  chat: (req: ChatRequest) =>
+  chatProviders: () => request<ChatProviders>("/api/chat/providers"),
+
+  chat: (req: ChatRequest, accessToken?: string) =>
     request<ChatResponse>('/api/chat', {
       method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...(accessToken ? { Authorization: `Bearer ${accessToken}` } : {}) },
       body: JSON.stringify(req),
     }),
 

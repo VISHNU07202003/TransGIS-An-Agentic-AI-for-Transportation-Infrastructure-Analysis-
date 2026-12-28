@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
-import { api } from '../api/client';
+import { api, ApiError } from '../api/client';
 import type { ChatMessage } from '../components/ChatPanel';
-import type { ChatResponse, MapLocation } from '../types';
+import type { ChatProvider, ChatResponse, MapLocation } from '../types';
 export function useChat() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [loading, setLoading] = useState(false);
@@ -11,13 +11,24 @@ export function useChat() {
   const contextVersion = useRef(0);
   const conversationId = useRef<string>();
   const clearResult = () => { contextVersion.current++; setLastResponse(null); setLastQuestion(''); setError(null); };
-  const sendMessage = async (message: string, location?: MapLocation | null, selectedIntersectionId?: number) => {
+  const resetConversation = () => {
+    clearResult();
+    conversationId.current = undefined;
+    setMessages([]);
+  };
+  const sendMessage = async (message: string, location?: MapLocation | null, selectedIntersectionId?: number, provider: ChatProvider = 'legacy', accessToken?: string) => {
     if (loading) return;
     const version = contextVersion.current;
     setMessages(prev => [...prev, { role: 'user', content: message, timestamp: new Date() }]);
     setLoading(true); setLastResponse(null); setLastQuestion(message); setError(null);
     try {
-      const res = await api.chat({ message, location: location || undefined, selected_intersection_id: selectedIntersectionId, conversation_id: conversationId.current });
+      const useSnapshot = provider === 'snowflake_snapshot';
+      const res = await api.chat({
+        message, provider,
+        location: useSnapshot ? undefined : location || undefined,
+        selected_intersection_id: useSnapshot ? undefined : selectedIntersectionId,
+        conversation_id: conversationId.current,
+      }, useSnapshot ? accessToken?.trim() : undefined);
       conversationId.current = res.conversation_id;
       if (version === contextVersion.current) {
         setLastResponse(res);
@@ -25,10 +36,15 @@ export function useChat() {
       } else {
         setMessages(prev => [...prev, { role: 'agent', content: 'The location changed while this request was running. Ask again to analyze your new selection.', timestamp: new Date() }]);
       }
-    } catch {
-      if (version === contextVersion.current) setError('The analysis service could not be reached. Please try again.');
-      setMessages(prev => [...prev, { role: 'agent', content: 'The analysis service could not be reached. Please try again.', timestamp: new Date() }]);
+    } catch (err) {
+      let msg = 'The analysis service could not be reached. Please try again.';
+      if (err instanceof ApiError && provider === 'snowflake_snapshot') {
+        if (err.status === 401 || err.status === 403) msg = 'A valid analyst access token is required for Snowflake snapshot mode.';
+        if (err.status === 429) msg = 'Snapshot request budget or concurrency limit reached. Try later.';
+      }
+      if (version === contextVersion.current) setError(msg);
+      setMessages(prev => [...prev, { role: 'agent', content: msg, timestamp: new Date() }]);
     } finally { setLoading(false); }
   };
-  return { messages, sendMessage, loading, lastResponse, lastQuestion, error, clearResult };
+  return { messages, sendMessage, loading, lastResponse, lastQuestion, error, clearResult, resetConversation };
 }

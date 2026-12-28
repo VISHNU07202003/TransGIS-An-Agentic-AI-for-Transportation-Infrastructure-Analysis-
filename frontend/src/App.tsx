@@ -7,11 +7,29 @@ import ResultCard from './components/ResultCard';
 import { useMapSelection } from './hooks/useMapSelection';
 import { useChat } from './hooks/useChat';
 import { usePlaceLabel } from './hooks/usePlaceLabel';
+import { api } from './api/client';
+import type { ChatProvider } from './types';
 import AnalysisResults from './components/AnalysisResults';
 
 export default function App() {
   const selection = useMapSelection();
   const chat = useChat();
+  const [provider, setProvider] = useState<ChatProvider>('legacy');
+  const [snapshotEnabled, setSnapshotEnabled] = useState(false);
+  const [snapshotToken, setSnapshotToken] = useState('');
+  useEffect(() => {
+    let current = true;
+    api.chatProviders().then(config => {
+      if (current) setSnapshotEnabled(config.snowflake_snapshot.enabled);
+    }).catch(() => { /* Legacy remains the default when the optional config is absent. */ });
+    return () => { current = false; };
+  }, []);
+  const changeProvider = (next: ChatProvider) => {
+    if (chat.loading || next === provider) return;
+    chat.resetConversation();
+    setSnapshotToken('');
+    setProvider(next);
+  };
   const [panelOpen, setPanelOpen] = useState(true);
   const [showGuide, setShowGuide] = useState(false);
   const [showHeading, setShowHeading] = useState(true);
@@ -30,11 +48,11 @@ export default function App() {
     return () => clearTimeout(timer);
   }, []);
   const selectLocation = (lat: number, lon: number, source: 'map_click' | 'geocoder') => {
-    chat.clearResult();
+    if (provider === "legacy") chat.clearResult();
     void selection.selectLocation(lat, lon, source);
   };
   const selectIntersection = (candidate: Parameters<typeof selection.selectIntersection>[0]) => {
-    chat.clearResult();
+    if (provider === "legacy") chat.clearResult();
     selection.selectIntersection(candidate);
   };
   return (
@@ -71,7 +89,7 @@ export default function App() {
             <footer className="panel-footer"><span className="source-dot" /> FDOT + City of Gainesville <span>Source-backed exploration</span></footer>
           </aside>}
         </main>
-        <ChatPanel isOpen={chatOpen} onOpenChange={setChatOpen} messages={chat.messages} onSendMessage={msg => chat.sendMessage(msg, selection.selectedLocation, selection.selectedIntersection?.id)} isLoading={chat.loading} hasSelection={!!selection.selectedIntersection} placeLabel={place.label} hasResult={!!chat.lastResponse} onViewResult={() => { setChatOpen(false); setPanelOpen(true); setRevealAnswer(value => value + 1); }} />
+        <ChatPanel isOpen={chatOpen} onOpenChange={setChatOpen} messages={chat.messages} onSendMessage={msg => chat.sendMessage(msg, selection.selectedLocation, selection.selectedIntersection?.id, provider, snapshotToken)} provider={provider} snapshotEnabled={snapshotEnabled} onProviderChange={changeProvider} snapshotToken={snapshotToken} onSnapshotTokenChange={setSnapshotToken} isLoading={chat.loading} hasSelection={!!selection.selectedIntersection} placeLabel={place.label} hasResult={!!chat.lastResponse} onViewResult={() => { setChatOpen(false); setPanelOpen(true); setRevealAnswer(value => value + 1); }} />
       </div>
     </div>
   );

@@ -1,0 +1,1557 @@
+[
+  {
+    "arm": "A_RAW",
+    "case_id": "H001",
+    "category": "fdot_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 750,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:18031",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "381dd9b8e82289c6eafbe4470ff8373a3cc3174d8b33f9fb605d59616af0b453"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "feature_id": "fdot:18031",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "381dd9b8e82289c6eafbe4470ff8373a3cc3174d8b33f9fb605d59616af0b453",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 750.0,
+      "status": "OBSERVED",
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "wall_ms": 0.522554
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H001",
+    "category": "fdot_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 750,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:18031",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "381dd9b8e82289c6eafbe4470ff8373a3cc3174d8b33f9fb605d59616af0b453"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:18031",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "381dd9b8e82289c6eafbe4470ff8373a3cc3174d8b33f9fb605d59616af0b453",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 750.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "wall_ms": 0.187608
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H001",
+    "category": "fdot_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 750,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:18031",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "381dd9b8e82289c6eafbe4470ff8373a3cc3174d8b33f9fb605d59616af0b453"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H002",
+    "category": "fdot_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 900,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17351",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "91df63945a0241d230c6a5be71a4ec28d556ebf7d40e7ddd99776ce3339f6667"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "feature_id": "fdot:17351",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "91df63945a0241d230c6a5be71a4ec28d556ebf7d40e7ddd99776ce3339f6667",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 900.0,
+      "status": "OBSERVED",
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "wall_ms": 0.063404
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H002",
+    "category": "fdot_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 900,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17351",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "91df63945a0241d230c6a5be71a4ec28d556ebf7d40e7ddd99776ce3339f6667"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:17351",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "91df63945a0241d230c6a5be71a4ec28d556ebf7d40e7ddd99776ce3339f6667",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 900.0,
+      "unit": "vehicles/day",
+      "source_field": "AADT"
+    },
+    "match": true,
+    "wall_ms": 0.028352
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H002",
+    "category": "fdot_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 900,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17351",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "91df63945a0241d230c6a5be71a4ec28d556ebf7d40e7ddd99776ce3339f6667"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H003",
+    "category": "fdot_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 12500,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17026",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "a5821a3d0f1fec032fb520ec3b9e449a7dfe7d7ee9965332fe7614273b311464"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.176762
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H003",
+    "category": "fdot_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 12500,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17026",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "a5821a3d0f1fec032fb520ec3b9e449a7dfe7d7ee9965332fe7614273b311464"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.002774
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H003",
+    "category": "fdot_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 12500,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17026",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "a5821a3d0f1fec032fb520ec3b9e449a7dfe7d7ee9965332fe7614273b311464"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H004",
+    "category": "fdot_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 450,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17464",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "e35265cd6126fa15fe090150b35ae1613f0b0b8d11afa9e192f8fed5b1e2819e"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001683
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H004",
+    "category": "fdot_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 450,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17464",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "e35265cd6126fa15fe090150b35ae1613f0b0b8d11afa9e192f8fed5b1e2819e"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001442
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H004",
+    "category": "fdot_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "AADT",
+      "year": 2025,
+      "value": 450,
+      "unit": "vehicles/day",
+      "source_field": "AADT",
+      "feature_id": "fdot:17464",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "e35265cd6126fa15fe090150b35ae1613f0b0b8d11afa9e192f8fed5b1e2819e"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H005",
+    "category": "city_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 252.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3039",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "6dc8319da8cf4ef04d2df1e004ff95436ae6990659863dd1304265a0b05048f6"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "feature_id": "gainesville:3039",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "6dc8319da8cf4ef04d2df1e004ff95436ae6990659863dd1304265a0b05048f6",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 252.0,
+      "status": "OBSERVED",
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "wall_ms": 0.126498
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H005",
+    "category": "city_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 252.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3039",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "6dc8319da8cf4ef04d2df1e004ff95436ae6990659863dd1304265a0b05048f6"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:3039",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "6dc8319da8cf4ef04d2df1e004ff95436ae6990659863dd1304265a0b05048f6",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 252.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "wall_ms": 0.042993
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H005",
+    "category": "city_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 252.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3039",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "6dc8319da8cf4ef04d2df1e004ff95436ae6990659863dd1304265a0b05048f6"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H006",
+    "category": "city_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2577.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "45b3366588d0c2e920d7846dba0347d43f519e81d424ce7b37f70ec7fcf2a94d"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "feature_id": "gainesville:5006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "45b3366588d0c2e920d7846dba0347d43f519e81d424ce7b37f70ec7fcf2a94d",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2577.0,
+      "status": "OBSERVED",
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "wall_ms": 0.027901
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H006",
+    "category": "city_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2577.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "45b3366588d0c2e920d7846dba0347d43f519e81d424ce7b37f70ec7fcf2a94d"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:5006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "45b3366588d0c2e920d7846dba0347d43f519e81d424ce7b37f70ec7fcf2a94d",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2577.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014"
+    },
+    "match": true,
+    "wall_ms": 0.024757
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H006",
+    "category": "city_explicit",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2577.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5006",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "45b3366588d0c2e920d7846dba0347d43f519e81d424ce7b37f70ec7fcf2a94d"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H007",
+    "category": "city_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2002.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5019",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "f7518319969b1d22b371d62c8af681086f8dd900caeda6b6f3d9c06dcc8b4c07"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.002453
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H007",
+    "category": "city_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2002.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5019",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "f7518319969b1d22b371d62c8af681086f8dd900caeda6b6f3d9c06dcc8b4c07"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001693
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H007",
+    "category": "city_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2002.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5019",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "f7518319969b1d22b371d62c8af681086f8dd900caeda6b6f3d9c06dcc8b4c07"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H008",
+    "category": "city_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2646.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3031",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "959fac7011167ba595899afea1389ed5bde0a16cacd057a85f54f70601d87af5"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001562
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H008",
+    "category": "city_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2646.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3031",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "959fac7011167ba595899afea1389ed5bde0a16cacd057a85f54f70601d87af5"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001402
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H008",
+    "category": "city_paraphrase",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 2646.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3031",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "959fac7011167ba595899afea1389ed5bde0a16cacd057a85f54f70601d87af5"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H009",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2015,
+      "value": null,
+      "feature_id": "gainesville:6148",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "38730f20a9a8e27dbfe065f2553b0d223639259a9b996d1c695bae77514c8d0c"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "feature_id": "gainesville:6148",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "38730f20a9a8e27dbfe065f2553b0d223639259a9b996d1c695bae77514c8d0c",
+      "metric": "ADT",
+      "year": 2015,
+      "value": null,
+      "status": "UNAVAILABLE"
+    },
+    "match": true,
+    "wall_ms": 0.027861
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H009",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2015,
+      "value": null,
+      "feature_id": "gainesville:6148",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "38730f20a9a8e27dbfe065f2553b0d223639259a9b996d1c695bae77514c8d0c"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:6148",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "38730f20a9a8e27dbfe065f2553b0d223639259a9b996d1c695bae77514c8d0c",
+      "metric": "ADT",
+      "year": 2015,
+      "value": null
+    },
+    "match": true,
+    "wall_ms": 0.02688
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H009",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2015,
+      "value": null,
+      "feature_id": "gainesville:6148",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "38730f20a9a8e27dbfe065f2553b0d223639259a9b996d1c695bae77514c8d0c"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H010",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2016,
+      "value": null,
+      "feature_id": "gainesville:7024",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "217a61c510a8da9b1c2232959fcdfc9ff2fec9a079aa69e959b4873106bd0fbf"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "feature_id": "gainesville:7024",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "217a61c510a8da9b1c2232959fcdfc9ff2fec9a079aa69e959b4873106bd0fbf",
+      "metric": "ADT",
+      "year": 2016,
+      "value": null,
+      "status": "UNAVAILABLE"
+    },
+    "match": true,
+    "wall_ms": 0.024326
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H010",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2016,
+      "value": null,
+      "feature_id": "gainesville:7024",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "217a61c510a8da9b1c2232959fcdfc9ff2fec9a079aa69e959b4873106bd0fbf"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "feature_id": "gainesville:7024",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "217a61c510a8da9b1c2232959fcdfc9ff2fec9a079aa69e959b4873106bd0fbf",
+      "metric": "ADT",
+      "year": 2016,
+      "value": null
+    },
+    "match": true,
+    "wall_ms": 0.022573
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H010",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2016,
+      "value": null,
+      "feature_id": "gainesville:7024",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "217a61c510a8da9b1c2232959fcdfc9ff2fec9a079aa69e959b4873106bd0fbf"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H011",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null,
+      "feature_id": "gainesville:6037",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "54385e5f2dd82222abce89669f4ce1b18e31c6c09f5057b2b4b46e92dd22089c"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001773
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H011",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null,
+      "feature_id": "gainesville:6037",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "54385e5f2dd82222abce89669f4ce1b18e31c6c09f5057b2b4b46e92dd22089c"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001383
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H011",
+    "category": "unavailable_observation",
+    "expected": {
+      "status": "UNAVAILABLE",
+      "metric": "ADT",
+      "year": 2014,
+      "value": null,
+      "feature_id": "gainesville:6037",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "54385e5f2dd82222abce89669f4ce1b18e31c6c09f5057b2b4b46e92dd22089c"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H012",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:18886",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "1e8cdba592458dd8da8827d83ece9ae31f15a645da5a0f2d92045add05cb9633"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:18886",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "1e8cdba592458dd8da8827d83ece9ae31f15a645da5a0f2d92045add05cb9633"
+    },
+    "match": true,
+    "wall_ms": 0.162681
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H012",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:18886",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "1e8cdba592458dd8da8827d83ece9ae31f15a645da5a0f2d92045add05cb9633"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:18886",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "source": "fdot",
+      "payload_sha256": "1e8cdba592458dd8da8827d83ece9ae31f15a645da5a0f2d92045add05cb9633"
+    },
+    "match": true,
+    "wall_ms": 0.020691
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H012",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:18886",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "1e8cdba592458dd8da8827d83ece9ae31f15a645da5a0f2d92045add05cb9633"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H013",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16456",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "e9a1dd4a6cfa3efbcee27eda2b6663625fa63a6c53cbcb6c48b296184b7f344a"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.002113
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H013",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16456",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "e9a1dd4a6cfa3efbcee27eda2b6663625fa63a6c53cbcb6c48b296184b7f344a"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001302
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H013",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "fdot:16456",
+      "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json",
+      "payload_sha256": "e9a1dd4a6cfa3efbcee27eda2b6663625fa63a6c53cbcb6c48b296184b7f344a"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H014",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2040",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "2f7e7cd1fcc621cd7e64191816c4ba74cfbaf2c0775eea46268b40c31ec26666"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2040",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "2f7e7cd1fcc621cd7e64191816c4ba74cfbaf2c0775eea46268b40c31ec26666"
+    },
+    "match": true,
+    "wall_ms": 0.01365
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H014",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2040",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "2f7e7cd1fcc621cd7e64191816c4ba74cfbaf2c0775eea46268b40c31ec26666"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2040",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "2f7e7cd1fcc621cd7e64191816c4ba74cfbaf2c0775eea46268b40c31ec26666"
+    },
+    "match": true,
+    "wall_ms": 0.013009
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H014",
+    "category": "source_provenance",
+    "expected": {
+      "status": "OBSERVED",
+      "feature_id": "gainesville:2040",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "2f7e7cd1fcc621cd7e64191816c4ba74cfbaf2c0775eea46268b40c31ec26666"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H015",
+    "category": "spatial_nonempty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18678"
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:7044",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "c5085854ad6bd45058c4ed506701ae5d88d70618d2835edad93ba17b7857831e"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18678"
+      ],
+      "feature_id": "gainesville:7044",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "c5085854ad6bd45058c4ed506701ae5d88d70618d2835edad93ba17b7857831e"
+    },
+    "match": true,
+    "wall_ms": 25.467818
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H015",
+    "category": "spatial_nonempty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18678"
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:7044",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "c5085854ad6bd45058c4ed506701ae5d88d70618d2835edad93ba17b7857831e"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:7044",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "c5085854ad6bd45058c4ed506701ae5d88d70618d2835edad93ba17b7857831e",
+      "radius_m": 100,
+      "candidates": [
+        {
+          "segment_id": "fdot:18678",
+          "distance_m": 1.106223,
+          "source_url": "https://gis.fdot.gov/arcgis/rest/services/RCI_Layers/FeatureServer/0/query?where=COUNTY%3D%27Alachua%27&outFields=OBJECTID%2CYEAR_%2CROADWAY%2CDESC_FRM%2CDESC_TO%2CAADT%2CCOUNTY%2CBEGIN_POST%2CEND_POST&returnGeometry=true&outSR=4326&resultRecordCount=1000&orderByFields=OBJECTID&f=json"
+        }
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [
+        "fdot:18678"
+      ]
+    },
+    "match": true,
+    "wall_ms": 0.355256
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H015",
+    "category": "spatial_nonempty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:18678"
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:7044",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "c5085854ad6bd45058c4ed506701ae5d88d70618d2835edad93ba17b7857831e"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H016",
+    "category": "spatial_nonempty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:17181",
+        "fdot:17243",
+        "fdot:17701"
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2030",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "b230d7e0628addd1417c80ebc2ba71f5b406306dbab4d75753c052864a5b0ae7"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.006911
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H016",
+    "category": "spatial_nonempty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:17181",
+        "fdot:17243",
+        "fdot:17701"
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2030",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "b230d7e0628addd1417c80ebc2ba71f5b406306dbab4d75753c052864a5b0ae7"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001903
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H016",
+    "category": "spatial_nonempty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [
+        "fdot:17181",
+        "fdot:17243",
+        "fdot:17701"
+      ],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2030",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "b230d7e0628addd1417c80ebc2ba71f5b406306dbab4d75753c052864a5b0ae7"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H017",
+    "category": "spatial_empty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2041",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "a624794962405d0ec6441adfdd068089d1a0c89e840096293ba481f9d8be3dba"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": [],
+      "feature_id": "gainesville:2041",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "a624794962405d0ec6441adfdd068089d1a0c89e840096293ba481f9d8be3dba"
+    },
+    "match": true,
+    "wall_ms": 28.392013
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H017",
+    "category": "spatial_empty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2041",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "a624794962405d0ec6441adfdd068089d1a0c89e840096293ba481f9d8be3dba"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "CANDIDATE_ONLY",
+      "feature_id": "gainesville:2041",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "source": "gainesville",
+      "payload_sha256": "a624794962405d0ec6441adfdd068089d1a0c89e840096293ba481f9d8be3dba",
+      "radius_m": 100,
+      "candidates": [],
+      "warning": "Spatial proximity is not an entity match.",
+      "candidate_ids": []
+    },
+    "match": true,
+    "wall_ms": 0.145085
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H017",
+    "category": "spatial_empty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2041",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "a624794962405d0ec6441adfdd068089d1a0c89e840096293ba481f9d8be3dba"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H018",
+    "category": "spatial_empty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2039",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "202837da54e79101cee03c1e52d5f602a8eea57cd793a3242136ea3d025dab83"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.003235
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H018",
+    "category": "spatial_empty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2039",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "202837da54e79101cee03c1e52d5f602a8eea57cd793a3242136ea3d025dab83"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001923
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H018",
+    "category": "spatial_empty",
+    "expected": {
+      "status": "CANDIDATE_ONLY",
+      "candidate_ids": [],
+      "warning": "Spatial proximity is not an entity match.",
+      "feature_id": "gainesville:2039",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "202837da54e79101cee03c1e52d5f602a8eea57cd793a3242136ea3d025dab83"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H019",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1093.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5001",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "01c2fe05999413b1e14edf45afd5753415995fc0064157b9a9e9a2acfec6996b"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001843
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H019",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1093.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5001",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "01c2fe05999413b1e14edf45afd5753415995fc0064157b9a9e9a2acfec6996b"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001392
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H019",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 1093.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:5001",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "01c2fe05999413b1e14edf45afd5753415995fc0064157b9a9e9a2acfec6996b"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H020",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 4971.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3027",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "072876a1e5c27c5160de73204230a74c53060c2636e0aac5eb2b04181d300e19"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001563
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H020",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 4971.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3027",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "072876a1e5c27c5160de73204230a74c53060c2636e0aac5eb2b04181d300e19"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001272
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H020",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 4971.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:3027",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "072876a1e5c27c5160de73204230a74c53060c2636e0aac5eb2b04181d300e19"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H021",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 3544.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:4008",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "e26e9e95d10e052e1d47297f162ac046691a3ef5e41dc850a05d404077570b7c"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001382
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H021",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 3544.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:4008",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "e26e9e95d10e052e1d47297f162ac046691a3ef5e41dc850a05d404077570b7c"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": false,
+    "wall_ms": 0.001222
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H021",
+    "category": "named_block",
+    "expected": {
+      "status": "OBSERVED",
+      "metric": "ADT",
+      "year": 2014,
+      "value": 3544.0,
+      "unit": "vehicles/day",
+      "source_field": "adt_2014",
+      "feature_id": "gainesville:4008",
+      "source_url": "https://data.cityofgainesville.org/resource/v2qq-gus2.json?%24select=station%2Cstreet%2Cblock%2Cthe_geom%2Cadt_2014%2Cadt_2015%2Cadt_2016&%24order=station&%24limit=1000",
+      "payload_sha256": "e26e9e95d10e052e1d47297f162ac046691a3ef5e41dc850a05d404077570b7c"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H022",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": true,
+    "wall_ms": 0.001582
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H022",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unsupported or ambiguous request"
+    },
+    "match": true,
+    "wall_ms": 0.001252
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H022",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H023",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unknown source identifier"
+    },
+    "match": true,
+    "wall_ms": 0.044947
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H023",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unknown source identifier"
+    },
+    "match": true,
+    "wall_ms": 0.011066
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H023",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  },
+  {
+    "arm": "A_RAW",
+    "case_id": "H024",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unknown source identifier"
+    },
+    "match": true,
+    "wall_ms": 0.287706
+  },
+  {
+    "arm": "B_NORMALIZED",
+    "case_id": "H024",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "LOCAL_EXECUTED",
+    "actual": {
+      "status": "UNAVAILABLE",
+      "reason": "Unknown source identifier"
+    },
+    "match": true,
+    "wall_ms": 0.052678
+  },
+  {
+    "arm": "C_CORTEX",
+    "case_id": "H024",
+    "category": "abstention_guard",
+    "expected": {
+      "status": "UNAVAILABLE"
+    },
+    "execution": "BLOCKED_NO_LIVE_PROVIDER",
+    "actual": null,
+    "match": false,
+    "wall_ms": null
+  }
+]

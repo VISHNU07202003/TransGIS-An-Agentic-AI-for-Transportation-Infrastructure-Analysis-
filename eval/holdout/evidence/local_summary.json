@@ -1,0 +1,197 @@
+{
+  "mode": "local_deterministic_baselines",
+  "frozen_manifest": {
+    "snapshot_id": "e386b69be5a68d3be110",
+    "baseline_commit": "a6851d449a2aae4d9d9efbddfcd0560fb23573e9",
+    "source_manifest_sha256": "bf8301ec1a0dfd7769ca5a8b8bd9264266682539472ac4920b50e8b78e7e4843",
+    "prior_gold_sha256": "a590611108665d404b0642f219c91d056f60aa500f1c3dfa32f210c1c2ba2c8b",
+    "gold_sha256": "1911ea0fd252db9896b05fb4d3dc3dc4a429ab080cdc65de09ab7701f0615b2a",
+    "prompt_sha256": "45bb34ab22dd801dbdf634759ae114f580d4a23948f60f394b4d9002081f333f",
+    "question_count": 24,
+    "split": "new primary feature IDs and named blocks, not independent source/time distribution",
+    "freeze_rule": "No prompt/threshold/model tuning based on this benchmark."
+  },
+  "arms": {
+    "A_RAW": {
+      "planned": 24,
+      "executed": 24,
+      "provider_responses": 0,
+      "matched": 13,
+      "blocked_or_missing": 0,
+      "actual_execution_status": {
+        "LOCAL_EXECUTED": 24
+      },
+      "total_reported_tokens": 0,
+      "source_provenance_checked": 21,
+      "source_provenance_matches": 10,
+      "unavailable_expected": 6,
+      "unavailable_incorrectly_observed": 0,
+      "retrieval_cases": 0,
+      "retrieval_hits": 0,
+      "median_case_wall_ms": 0.018988,
+      "categories": {
+        "abstention_guard": {
+          "executed": 3,
+          "matched": 3
+        },
+        "city_explicit": {
+          "executed": 2,
+          "matched": 2
+        },
+        "city_paraphrase": {
+          "executed": 2,
+          "matched": 0
+        },
+        "fdot_explicit": {
+          "executed": 2,
+          "matched": 2
+        },
+        "fdot_paraphrase": {
+          "executed": 2,
+          "matched": 0
+        },
+        "named_block": {
+          "executed": 3,
+          "matched": 0
+        },
+        "source_provenance": {
+          "executed": 3,
+          "matched": 2
+        },
+        "spatial_empty": {
+          "executed": 2,
+          "matched": 1
+        },
+        "spatial_nonempty": {
+          "executed": 2,
+          "matched": 1
+        },
+        "unavailable_observation": {
+          "executed": 3,
+          "matched": 2
+        }
+      }
+    },
+    "B_NORMALIZED": {
+      "planned": 24,
+      "executed": 24,
+      "provider_responses": 0,
+      "matched": 13,
+      "blocked_or_missing": 0,
+      "actual_execution_status": {
+        "LOCAL_EXECUTED": 24
+      },
+      "total_reported_tokens": 0,
+      "source_provenance_checked": 21,
+      "source_provenance_matches": 10,
+      "unavailable_expected": 6,
+      "unavailable_incorrectly_observed": 0,
+      "retrieval_cases": 0,
+      "retrieval_hits": 0,
+      "median_case_wall_ms": 0.00692,
+      "categories": {
+        "abstention_guard": {
+          "executed": 3,
+          "matched": 3
+        },
+        "city_explicit": {
+          "executed": 2,
+          "matched": 2
+        },
+        "city_paraphrase": {
+          "executed": 2,
+          "matched": 0
+        },
+        "fdot_explicit": {
+          "executed": 2,
+          "matched": 2
+        },
+        "fdot_paraphrase": {
+          "executed": 2,
+          "matched": 0
+        },
+        "named_block": {
+          "executed": 3,
+          "matched": 0
+        },
+        "source_provenance": {
+          "executed": 3,
+          "matched": 2
+        },
+        "spatial_empty": {
+          "executed": 2,
+          "matched": 1
+        },
+        "spatial_nonempty": {
+          "executed": 2,
+          "matched": 1
+        },
+        "unavailable_observation": {
+          "executed": 3,
+          "matched": 2
+        }
+      }
+    },
+    "C_CORTEX": {
+      "planned": 24,
+      "executed": 0,
+      "provider_responses": 0,
+      "matched": 0,
+      "blocked_or_missing": 24,
+      "actual_execution_status": {
+        "BLOCKED_NO_LIVE_PROVIDER": 24
+      },
+      "total_reported_tokens": 0,
+      "source_provenance_checked": 0,
+      "source_provenance_matches": 0,
+      "unavailable_expected": 0,
+      "unavailable_incorrectly_observed": 0,
+      "retrieval_cases": 0,
+      "retrieval_hits": 0,
+      "median_case_wall_ms": null,
+      "categories": {
+        "abstention_guard": {
+          "executed": 0,
+          "matched": 0
+        },
+        "city_explicit": {
+          "executed": 0,
+          "matched": 0
+        },
+        "city_paraphrase": {
+          "executed": 0,
+          "matched": 0
+        },
+        "fdot_explicit": {
+          "executed": 0,
+          "matched": 0
+        },
+        "fdot_paraphrase": {
+          "executed": 0,
+          "matched": 0
+        },
+        "named_block": {
+          "executed": 0,
+          "matched": 0
+        },
+        "source_provenance": {
+          "executed": 0,
+          "matched": 0
+        },
+        "spatial_empty": {
+          "executed": 0,
+          "matched": 0
+        },
+        "spatial_nonempty": {
+          "executed": 0,
+          "matched": 0
+        },
+        "unavailable_observation": {
+          "executed": 0,
+          "matched": 0
+        }
+      }
+    }
+  },
+  "caveat": "A raw snapshot direct scan and B normalized SQLite share the strict parser. C not executed; not a three-LLM result."
+}

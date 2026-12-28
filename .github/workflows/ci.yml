@@ -98,3 +98,4 @@ jobs:
       - run: python -m pip install -r warehouse_snowflake/requirements.txt
       - run: python -m unittest discover -s warehouse_snowflake/tests -v
       - run: python -m unittest warehouse_snowflake.cortex.test_verify warehouse_snowflake.cortex.test_guard warehouse_snowflake.cortex.test_pinned warehouse_snowflake.labs.test_verify -v
+      - run: python -m unittest eval.holdout.test_holdout eval.holdout.test_live_evidence -v

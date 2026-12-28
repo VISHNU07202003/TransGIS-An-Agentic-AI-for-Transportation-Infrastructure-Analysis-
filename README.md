@@ -262,3 +262,26 @@ This project is licensed under the [MIT License](LICENSE).
 
 ### TransGIS Snowflake Cortex + SnowPro Core phase
 The independent public-source pilot now includes a [grounded Cortex router](warehouse_snowflake/cortex/README.md) and [hands-on SnowPro labs](warehouse_snowflake/labs/README.md). Two real 88-case Llama 3.3 70B executions are retained: baseline 15/88, revised prompt 88/88 on the same bounded benchmark (not a held-out or production accuracy claim). Four actual Cortex Search queries provide retrieval evidence; authoritative values and provenance come from static, validated SQL, never generated SQL. Live RBAC, Time Travel/zero-copy clones, one-shot Streams/Tasks and query-history/warehouse metering were verified; per-query credit attribution remained pending at capture. Search indexing/serving and compute were suspended. This is a separate pilot/CLI, not live integration of the original agent, or a real 720-run A/B/C study.
+
+### TransGIS Phase 3 — integrated snapshot chat and independent evaluation
+
+The original GIS remains the default. An authenticated, rate-limited
+[Snowflake snapshot mode](backend/SNOWFLAKE_SNAPSHOT.md) is available inside
+FastAPI and React; it displays typed records and source provenance, not raw
+model-generated answers. It is disabled by default and refuses unsafe or
+unsupported questions rather than silently switching providers.
+
+A [new frozen 24-question A/B/C comparison](eval/holdout/README.md) executed
+72 genuine Snowflake Llama 3.3 70B model calls (24 per arm). Raw landing,
+normalized typed views and Cortex Search each scored 24/24, with 21/21
+provenance checks and three named-block retrieval hits per arm. Local
+deterministic raw/SQLite baselines each scored 13/24. The holdout uses new
+primary feature IDs and wording from the same public snapshot, not an
+independent geographic or temporal distribution. All arms tied; no Cortex
+accuracy uplift, production throughput, or final cost claim is made.
+
+Actual Snowflake worksheet evidence and query history are committed with
+the scorer. The application path passed offline route tests and an actual
+FastAPI HTTP + React DOM fixture smoke, with mocked cloud calls; live
+connector-profile and actual browser/Docker execution remain to be verified.
+The old 720 simulated A/B/C remains labeled as historical simulation.

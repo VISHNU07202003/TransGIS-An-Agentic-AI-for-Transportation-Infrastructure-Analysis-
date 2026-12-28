@@ -32,8 +32,10 @@ def validate(question,plan,retrieval,requires_search):
     else:return 'INVALID_OPERATION'
     return 'VALID'
 
-def ask(conn,question,search=True):
+def ask(conn,question,search=True,*,plan_validator=None,statement_timeout_seconds=120,query_tag="transgis-cortex-ask-v2",pin_search=False):
     if not 1<=len(question)<=500: raise ValueError('Question must be 1–500 characters')
+    if type(statement_timeout_seconds) is not int or not 1<=statement_timeout_seconds<=120:raise ValueError('Invalid statement timeout')
+    if not isinstance(query_tag,str) or not re.fullmatch(r'[A-Za-z0-9_-]{1,64}',query_tag):raise ValueError('Invalid query tag')
     ids=[]; retrieval={}
     with conn.cursor() as cur:
         def query(sql,params=()):
@@ -41,16 +43,19 @@ def ask(conn,question,search=True):
         query('USE WAREHOUSE TG_DEMO_WH')
         query('USE DATABASE TG_PORTFOLIO_DEMO_DB')
         query('USE SCHEMA PILOT')
-        query("ALTER SESSION SET QUERY_TAG='transgis-cortex-ask-v2',STATEMENT_TIMEOUT_IN_SECONDS=120")
+        query(f"ALTER SESSION SET QUERY_TAG='{query_tag}',STATEMENT_TIMEOUT_IN_SECONDS={statement_timeout_seconds}")
         if search:
             # Snowflake pyformat binds safely substitute literal strings; SEARCH_PREVIEW only accepts constants.
-            req=json.dumps(dict(query=question,columns=['FEATURE_ID','DOCUMENT_TEXT','SOURCE'],limit=5))
+            search_request=dict(query=question,columns=['FEATURE_ID','DOCUMENT_TEXT','SOURCE'],limit=5)
+            if pin_search:search_request['filter']={'@eq':{'SNAPSHOT_ID':SID}}
+            req=json.dumps(search_request)
             retrieval=json.loads(query("SELECT SNOWFLAKE.CORTEX.SEARCH_PREVIEW(%s,%s)",(SERVICE,req)).fetchone()[0])
         prompt=GUIDE_V2+' QUESTION: '+question+' RETRIEVED: '+json.dumps(retrieval.get('results',[]))
         raw=json.loads(query("SELECT AI_COMPLETE(model=>%s,prompt=>%s,model_parameters=>{'temperature':0,'max_tokens':180},show_details=>TRUE)",(MODEL,prompt)).fetchone()[0])
         try:plan=parse_plan(raw['choices'][0]['messages'])
         except (ValueError,KeyError,TypeError,IndexError):plan=None
         guard=validate(question,plan,retrieval,search)
+        if guard=='VALID' and plan_validator is not None:guard=plan_validator(plan,retrieval)
         answer={'status':'UNAVAILABLE'}
         if guard=='VALID':
             fid=plan['feature_id']
