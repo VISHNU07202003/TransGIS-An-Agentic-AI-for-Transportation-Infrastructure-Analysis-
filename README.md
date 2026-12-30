@@ -20,7 +20,8 @@
 [![PostGIS](https://img.shields.io/badge/PostGIS-3.4-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgis.net/)
 [![MapLibre GL](https://img.shields.io/badge/MapLibre_GL-4.7-2F54EB?style=for-the-badge&logo=mapbox&logoColor=white)](https://maplibre.org/)
 [![NaviGator AI](https://img.shields.io/badge/UF_NaviGator_AI-gpt--oss--20b-F37021?style=for-the-badge)](https://docs.ai.it.ufl.edu/)
-[![Tests](https://img.shields.io/badge/Behavioral_Coverage-23_Tests-brightgreen?style=for-the-badge&logo=pytest&logoColor=white)](backend/tests/)
+[![Tests](https://img.shields.io/badge/Offline_Tests-110_Passing-brightgreen?style=for-the-badge&logo=pytest&logoColor=white)](backend/tests/)
+[![Snowflake](https://img.shields.io/badge/Snowflake-GEOGRAPHY_%2B_Cortex_AI-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)](warehouse_snowflake/README.md)
 
 <p align="center">
   <b>A grounded agent architecture that restricts factual transportation responses to validated authoritative records (FDOT & City of Gainesville open data), transparently binds outputs to data provenance, and explicitly refuses unsupported measurements through a deterministic no-data policy.</b>
@@ -51,6 +52,8 @@ New independent source-level pilot using real bounded official FDOT/Gainesville 
 ---
 
 ## System Architecture
+
+![TransGIS — Agentic Geospatial AI System Architecture](docs/images/transgis_architecture_overview.jpg)
 
 ```text
                            USER INTERACTION
@@ -281,7 +284,10 @@ independent geographic or temporal distribution. All arms tied; no Cortex
 accuracy uplift, production throughput, or final cost claim is made.
 
 Actual Snowflake worksheet evidence and query history are committed with
-the scorer. The application path passed offline route tests and an actual
-FastAPI HTTP + React DOM fixture smoke, with mocked cloud calls; live
-connector-profile and actual browser/Docker execution remain to be verified.
+the scorer. The integrated `snowflake_snapshot` application path passed
+**110 offline tests** (`78` backend + `7` Snowflake pilot + `17` Cortex/labs +
+`8` holdout), a FastAPI HTTP + React DOM fixture smoke, and a live
+least-privilege Snowflake smoke run (`USE SECONDARY ROLES NONE`, `TG_DEMO_WH`,
+and `TG_PUBLIC_SEARCH`) recorded in
+[sanitized smoke evidence](eval/holdout/evidence/live/app_smoke_sanitized.json).
 The old 720 simulated A/B/C remains labeled as historical simulation.
